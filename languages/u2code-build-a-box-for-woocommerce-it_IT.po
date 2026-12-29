@@ -1,0 +1,1604 @@
+# Copyright (C) 2026 U2Code
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: U2Code Build a Box for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/u2code-build-a-box-for-woocommerce\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-18T17:02:23+00:00\n"
+"PO-Revision-Date: 2026-12-18T17:02:23+00:00\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: u2code-build-a-box-for-woocommerce\n"
+"Language: it_IT\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+#: u2code-build-a-box-for-woocommerce.php
+msgid "U2Code Build a Box for WooCommerce"
+msgstr "U2Code Build a Box per WooCommerce"
+
+#. Description of the plugin
+#: u2code-build-a-box-for-woocommerce.php
+msgid "Let shoppers build their own box from a set of products: any 6 beers, 12 cookies or a gift set, sold as one product."
+msgstr "Permetti ai clienti di comporre il proprio box partendo da una selezione di prodotti: 6 birre a scelta, 12 biscotti o un set regalo, venduti come un unico prodotto."
+
+#. Author of the plugin
+#: u2code-build-a-box-for-woocommerce.php
+msgid "U2Code"
+msgstr "U2Code"
+
+#. Author URI of the plugin
+#: u2code-build-a-box-for-woocommerce.php
+msgid "https://u2code.com/"
+msgstr "https://u2code.com/"
+
+#: src/Modules/ModuleCatalogue.php:24
+msgid "Several box sizes"
+msgstr "Più formati del box"
+
+#: src/Modules/ModuleCatalogue.php:25
+msgid "Offer 6, 12 or 24 items in one product, each size with its own price, plus a minimum box value and items that cost extra."
+msgstr "Offri 6, 12 o 24 articoli in un unico prodotto, ogni formato con il proprio prezzo, più un valore minimo del box e articoli con costo extra."
+
+#. translators: %d: number of items
+#: src/Frontend/AddToCartRenderer.php:501
+#, php-format
+msgid "Choose %d item."
+msgid_plural "Choose %d items."
+msgstr[0] "Scegli %d articolo."
+msgstr[1] "Scegli %d articoli."
+
+#. translators: %s: lowest box price
+#: src/Product/BoxProduct.php:389
+#, php-format
+msgid "From %s"
+msgstr "Da %s"
+
+#: src/Modules/ModuleCatalogue.php:20
+msgid "Sections and quotas"
+msgstr "Sezioni e quote"
+
+#: src/Modules/ModuleCatalogue.php:21
+msgid "Split a box into sections, each with its own items and limits, such as 3 ales and 3 stouts, and let shoppers fill it step by step."
+msgstr "Dividi un box in sezioni, ognuna con i propri articoli e limiti, ad esempio 3 ale e 3 stout, e lascia che i clienti lo riempiano passo dopo passo."
+
+#. translators: %s: product name
+#: src/Admin/ProductPanels.php:262
+#: views/admin/product/contents.php:82
+msgid "Remove"
+msgstr "Rimuovi"
+
+#: views/admin/product/contents.php:23
+msgid "Items come from"
+msgstr "Articoli presi da"
+
+#: views/admin/product/contents.php:26
+msgid "Products I choose"
+msgstr "Prodotti che scelgo"
+
+#: views/admin/product/contents.php:38
+msgid "Search for a product or variation"
+msgstr "Cerca un prodotto o una variazione"
+
+#: views/admin/product/contents.php:41
+msgid "A variable product adds all its variations. To offer only some, add the variations themselves."
+msgstr "Un prodotto variabile aggiunge tutte le sue variazioni. Per offrirne solo alcune, aggiungi direttamente le variazioni."
+
+#: views/admin/product/contents.php:93
+msgid "Categories"
+msgstr "Categorie"
+
+#: views/admin/product/contents.php:95
+msgid "Search for a category"
+msgstr "Cerca una categoria"
+
+#: views/admin/product/contents.php:102
+msgid "Tags"
+msgstr "Tag"
+
+#: views/admin/product/contents.php:104
+msgid "Search for a tag"
+msgstr "Cerca un tag"
+
+#: views/admin/product/contents.php:49
+msgid "Minimum"
+msgstr "Minimo"
+
+#: views/admin/product/contents.php:50
+msgid "Maximum"
+msgstr "Massimo"
+
+#. translators: %s: product name
+#: src/Admin/ProductPanels.php:270
+#: views/admin/product/contents.php:78 views/admin/product/contents.php:127
+#: views/admin/product/rules.php:50
+msgid "No limit"
+msgstr "Nessun limite"
+
+#: views/admin/product/rules.php:66
+#: views/frontend/box/layout-list.php:27
+msgid "Price"
+msgstr "Prezzo"
+
+#: views/admin/product/rules.php:84
+msgid "Percentage off each item"
+msgstr "Percentuale di sconto su ogni articolo"
+
+#: assets/build/admin/customizer.js:1
+msgid "Items"
+msgstr "Articoli"
+
+#: views/admin/product/contents.php:51
+msgid "Actions"
+msgstr "Azioni"
+
+#: views/admin/product/contents.php:48
+#: views/frontend/box/layout-list.php:25
+msgid "Item"
+msgstr "Articolo"
+
+#: views/admin/product/rules.php:24
+msgid "Box size"
+msgstr "Formato del box"
+
+#. translators: 1: modules that are on, 2: all modules
+#: src/Admin/Admin.php:91
+#, php-format
+msgid "%1$d of %2$d on"
+msgstr "%1$d di %2$d attivi"
+
+#: src/Admin/Admin.php:107 src/Settings/CustomOptions/IntegrationOption.php:177
+#: views/admin/getting-started.php:76 views/admin/getting-started.php:161
+#: views/admin/getting-started.php:198
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: src/Admin/Admin.php:108 src/Admin/GettingStarted.php:59
+#: views/admin/settings/header.php:29 views/admin/settings/welcome.php:46
+msgid "Getting started"
+msgstr "Primi passi"
+
+#: src/Admin/Admin.php:130
+msgid "U2Code Build a Box is active."
+msgstr "U2Code Build a Box è attivo."
+
+#: src/Admin/Admin.php:132
+msgid "Create your first box"
+msgstr "Crea il tuo primo box"
+
+#: src/Admin/Customizer/Customizer.php:184
+msgid "Loading the customizer…"
+msgstr "Caricamento dell'editor del layout…"
+
+#: src/Admin/GettingStarted.php:58
+msgid "Build a Box: Getting started"
+msgstr "Build a Box: primi passi"
+
+#: src/Admin/GettingStarted.php:105 src/Admin/GettingStarted.php:107
+msgid "Create a box"
+msgstr "Crea un box"
+
+#: src/Admin/GettingStarted.php:106
+msgid "Add a product of the Box type, pick the items shoppers choose from, and set how many go in the box and how it is priced."
+msgstr "Aggiungi un prodotto di tipo Box, seleziona gli articoli tra cui i clienti scelgono e imposta quanti ne entrano nel box e come viene prezzato."
+
+#: src/Admin/GettingStarted.php:107
+msgid "Edit your box"
+msgstr "Modifica il tuo box"
+
+#: src/Admin/GettingStarted.php:113
+msgid "Choose how the builder looks"
+msgstr "Scegli l'aspetto del configuratore"
+
+#: src/Admin/GettingStarted.php:114
+msgid "Grid or list, columns, the item controls, colours and texts, in a live preview of a product page. It applies to every box."
+msgstr "Griglia o elenco, colonne, controlli degli articoli, colori e testi, in un'anteprima dal vivo di una pagina prodotto. Si applica a ogni box."
+
+#: src/Admin/GettingStarted.php:115
+msgid "Open the layout"
+msgstr "Apri il layout"
+
+#: src/Admin/GettingStarted.php:121
+msgid "See it in your store"
+msgstr "Guardalo nel tuo negozio"
+
+#: src/Admin/GettingStarted.php:122
+msgid "The builder shows on the box's product page: shoppers fill the box, follow the count and the total, and add it to the cart in one go."
+msgstr "Il configuratore appare nella pagina prodotto del box: i clienti riempiono il box, seguono il conteggio e il totale e lo aggiungono al carrello in un solo passaggio."
+
+#: src/Admin/GettingStarted.php:123
+msgid "View your box"
+msgstr "Visualizza il tuo box"
+
+#: src/Admin/GettingStarted.php:126
+msgid "Available once a box is published."
+msgstr "Disponibile quando un box viene pubblicato."
+
+#: src/Admin/GettingStarted.php:130
+msgid "Place a test order"
+msgstr "Effettua un ordine di prova"
+
+#: src/Admin/GettingStarted.php:131
+msgid "Fill a box and check out, to see the box and its items in the order, the e-mails and the stock."
+msgstr "Riempi un box e completa l'ordine per vedere il box e i suoi articoli nell'ordine, nelle e-mail e nel magazzino."
+
+#: src/Admin/GettingStarted.php:132
+msgid "Visit the shop"
+msgstr "Visita il negozio"
+
+#: src/Admin/GettingStarted.php:169 src/Admin/GettingStarted.php:188
+#: src/Settings/SettingsHeader.php:74
+msgid "You are not allowed to do this."
+msgstr "Non sei autorizzato a eseguire questa operazione."
+
+#: src/Admin/GettingStarted.php:298
+msgid "Put a box on any page"
+msgstr "Inserisci un box in qualsiasi pagina"
+
+#. translators: %s: shortcode
+#: src/Admin/GettingStarted.php:300
+#, php-format
+msgid "The shortcode %s shows a box builder in a post or a page."
+msgstr "Lo shortcode %s mostra un configuratore di box in un articolo o in una pagina."
+
+#: src/Admin/GettingStarted.php:304
+msgid "Change a box from the cart"
+msgstr "Modifica un box dal carrello"
+
+#: src/Admin/GettingStarted.php:305
+msgid "Shoppers open a box from the cart, change its items and put it back in place of the old one."
+msgstr "I clienti aprono un box dal carrello, ne cambiano gli articoli e lo rimettono al posto di quello precedente."
+
+#: src/Admin/GettingStarted.php:309
+msgid "Gift notes"
+msgstr "Messaggi regalo"
+
+#: src/Admin/GettingStarted.php:310
+msgid "Turn on Gift note on a box's Box rules tab: the note goes with the order, to the e-mails and to the packing slip."
+msgstr "Attiva Messaggio regalo nella scheda Regole del box: il messaggio accompagna l'ordine e compare nelle e-mail e nella distinta di imballaggio."
+
+#: src/Admin/GettingStarted.php:314
+msgid "Boxes in the cart and orders"
+msgstr "Box nel carrello e negli ordini"
+
+#: src/Admin/GettingStarted.php:315
+msgid "How items show under their box, what a priced-in item says, and how boxes count in the cart."
+msgstr "Come appaiono gli articoli sotto il loro box, cosa indica un articolo incluso nel prezzo e come vengono contati i box nel carrello."
+
+#: src/Admin/ProductPanels.php:48
+msgid "Box contents"
+msgstr "Contenuto del box"
+
+#: src/Admin/ProductPanels.php:55
+msgid "Box rules"
+msgstr "Regole del box"
+
+#. translators: %s: product name
+#: src/Admin/ProductPanels.php:264 views/admin/product/contents.php:82
+#, php-format
+msgid "Remove %s"
+msgstr "Rimuovi %s"
+
+#. translators: %s: product name
+#: src/Admin/ProductPanels.php:266 views/admin/product/contents.php:74
+#, php-format
+msgid "Minimum of %s"
+msgstr "Minimo di %s"
+
+#. translators: %s: product name
+#: src/Admin/ProductPanels.php:268 views/admin/product/contents.php:78
+#, php-format
+msgid "Maximum of %s"
+msgstr "Massimo di %s"
+
+#: src/Admin/ProductPanels.php:269 views/admin/product/contents.php:66
+msgid "All variations"
+msgstr "Tutte le variazioni"
+
+#: src/Admin/ProductPanels.php:271 views/admin/product/contents.php:60
+msgid "Drag to reorder"
+msgstr "Trascina per riordinare"
+
+#: src/Box/ConfigurationValidator.php:71
+msgid "Your box is empty. Choose some items first."
+msgstr "Il tuo box è vuoto. Scegli prima alcuni articoli."
+
+#: src/Box/ConfigurationValidator.php:76
+msgid "An item you chose cannot go in this box."
+msgstr "Un articolo che hai scelto non può entrare in questo box."
+
+#. translators: 1: maximum quantity, 2: item name
+#: src/Box/ConfigurationValidator.php:85
+#, php-format
+msgid "You can put at most %1$d of %2$s in this box."
+msgstr "Puoi mettere al massimo %1$d × %2$s in questo box."
+
+#. translators: %s: item name
+#: src/Box/ConfigurationValidator.php:93
+#, php-format
+msgid "%s is out of stock."
+msgstr "%s è esaurito."
+
+#. translators: 1: quantity in stock, 2: item name
+#: src/Box/ConfigurationValidator.php:96
+#, php-format
+msgid "Only %1$d of %2$s left in stock."
+msgstr "Quantità disponibile di %2$s: solo %1$d."
+
+#. translators: 1: minimum quantity, 2: item name
+#: src/Box/ConfigurationValidator.php:105
+#, php-format
+msgid "This box needs at least %1$d of %2$s."
+msgstr "Questo box deve contenere almeno %1$d × %2$s."
+
+#. translators: %d: number of items still missing
+#: src/Box/ConfigurationValidator.php:112
+#, php-format
+msgid "Add %d more item to fill the box."
+msgid_plural "Add %d more items to fill the box."
+msgstr[0] "Aggiungi ancora %d articolo per riempire il box."
+msgstr[1] "Aggiungi altri %d articoli per riempire il box."
+
+#. translators: %d: number of items over the limit
+#: src/Box/ConfigurationValidator.php:118
+#, php-format
+msgid "Remove %d item: the box is too full."
+msgid_plural "Remove %d items: the box is too full."
+msgstr[0] "Rimuovi %d articolo: il box è troppo pieno."
+msgstr[1] "Rimuovi %d articoli: il box è troppo pieno."
+
+#: src/Cart/CartDisplay.php:131 src/Order/OrderItems.php:207
+msgid "Box total"
+msgstr "Totale del box"
+
+#: src/Cart/CartDisplay.php:141
+msgid "Per box"
+msgstr "Per box"
+
+#: src/Cart/CartDisplay.php:183 src/Frontend/Assets.php:36
+#: src/Order/OrderItems.php:169 src/Settings/Sections/GeneralSection.php:39
+msgid "Included"
+msgstr "Incluso"
+
+#: src/Cart/CartManager.php:150
+msgid "Choose the items for your box first."
+msgstr "Scegli prima gli articoli per il tuo box."
+
+#: src/Cart/CartManager.php:407
+msgid "Items cannot be taken out of a box on their own, so the whole box was removed."
+msgstr "Gli articoli non possono essere tolti da un box singolarmente, quindi è stato rimosso l'intero box."
+
+#. translators: %s: box name
+#: src/Cart/CartManager.php:481
+#, php-format
+msgid "%s was removed from your cart because one of its items is no longer available."
+msgstr "%s è stato rimosso dal carrello perché uno dei suoi articoli non è più disponibile."
+
+#: src/Cart/CartManager.php:505
+msgid "A box without its items was removed from your cart. Choose the items and add it again."
+msgstr "Un box senza i suoi articoli è stato rimosso dal carrello. Scegli gli articoli e aggiungilo di nuovo."
+
+#. translators: 1: box name, 2: reasons
+#: src/Cart/CartManager.php:525
+#, php-format
+msgid "%1$s was removed from your cart: %2$s"
+msgstr "%1$s è stato rimosso dal carrello: %2$s"
+
+#: src/Cart/StoreApi.php:97
+msgid "Choose the items for your box on its product page."
+msgstr "Scegli gli articoli del tuo box nella sua pagina prodotto."
+
+#: src/Cart/StoreApi.php:128
+msgid "A box in your cart has no items. Remove it and add it again from its product page."
+msgstr "Un box nel tuo carrello non contiene articoli. Rimuovilo e aggiungilo di nuovo dalla sua pagina prodotto."
+
+#. translators: 1: box name, 2: reasons
+#: src/Cart/StoreApi.php:146
+#, php-format
+msgid "%1$s: %2$s Remove the box, then build it again."
+msgstr "%1$s: %2$s Rimuovi il box, poi componilo di nuovo."
+
+#. translators: 1: item name, 2: box name
+#: src/Cart/StoreApi.php:182
+#, php-format
+msgid "%1$s is part of %2$s and cannot be removed on its own. Remove the box instead."
+msgstr "%1$s fa parte di %2$s e non può essere rimosso singolarmente. Rimuovi invece il box."
+
+#: src/Cart/StoreApi.php:326
+msgid "box for a box line, item for an item inside a box."
+msgstr "\"box\" per una riga di box, \"item\" per un articolo all'interno di un box."
+
+#. translators: 1: minimum items, 2: maximum items
+#: src/Frontend/AddToCartRenderer.php:506
+#, php-format
+msgid "Choose %1$d to %2$d items."
+msgstr "Scegli da %1$d a %2$d articoli."
+
+#. translators: %d: minimum items
+#: src/Frontend/AddToCartRenderer.php:510
+#, php-format
+msgid "Choose at least %d item."
+msgid_plural "Choose at least %d items."
+msgstr[0] "Scegli almeno %d articolo."
+msgstr[1] "Scegli almeno %d articoli."
+
+#. translators: %s: discount amount
+#: src/Frontend/AddToCartRenderer.php:528
+#, php-format
+msgid "Box discount: %s off"
+msgstr "Sconto sul box: -%s"
+
+#. translators: %s: percentage
+#: src/Frontend/AddToCartRenderer.php:533
+#, php-format
+msgid "%s%% off every item in this box"
+msgstr "%s%% di sconto su ogni articolo di questo box"
+
+#. translators: %s: fee
+#: src/Frontend/AddToCartRenderer.php:538
+#, php-format
+msgid "Box fee: %s"
+msgstr "Supplemento del box: %s"
+
+#: src/Frontend/AddToCartRenderer.php:557
+msgid "Your box is ready"
+msgstr "Il tuo box è pronto"
+
+#. translators: {over} is a placeholder; keep it as it is.
+#: src/Frontend/AddToCartRenderer.php:559
+msgid "Remove {over} to fit the box"
+msgstr "Rimuovine {over} per rientrare nel box"
+
+#: src/Frontend/AddToCartRenderer.php:560
+msgid "The box is full"
+msgstr "Il box è pieno"
+
+#. translators: {name} and {max} are placeholders; keep them as they are.
+#: src/Frontend/AddToCartRenderer.php:562
+msgid "No more {name} available for this box"
+msgstr "Limite raggiunto per {name} in questo box"
+
+#. translators: {name} and {min} are placeholders; keep them as they are.
+#: src/Frontend/AddToCartRenderer.php:564
+msgid "Every box has at least {min} {name}"
+msgstr "Ogni box contiene almeno {min} {name}"
+
+#: src/Frontend/AddToCartRenderer.php:565
+msgid "The items could not be loaded. Please try again."
+msgstr "Non è stato possibile caricare gli articoli. Riprova."
+
+#. translators: {remaining} and {group} are placeholders; keep them as they are.
+#: src/Frontend/AddToCartRenderer.php:567
+msgid "Choose {remaining} more from {group}"
+msgstr "Scegline altri {remaining} da {group}"
+
+#. translators: {over} and {group} are placeholders; keep them as they are.
+#: src/Frontend/AddToCartRenderer.php:569
+msgid "Remove {over} from {group}"
+msgstr "Rimuovine {over} da {group}"
+
+#. translators: {group} is a placeholder; keep it as it is.
+#: src/Frontend/AddToCartRenderer.php:571
+msgid "{group} is full"
+msgstr "{group} è al completo"
+
+#. translators: {group} is a placeholder; keep it as it is.
+#: src/Frontend/AddToCartRenderer.php:573
+msgid "Fill {group} first"
+msgstr "Riempi prima {group}"
+
+#. translators: {selected}, {min} and {max} are placeholders; keep them as they are.
+#: src/Frontend/AddToCartRenderer.php:575
+msgid "{selected} of {size}"
+msgstr "{selected} di {size}"
+
+#. translators: {amount} is a placeholder; keep it as it is.
+#: src/Frontend/AddToCartRenderer.php:577
+msgid "Add {amount} more to reach the minimum box value"
+msgstr "Aggiungi altri {amount} per raggiungere il valore minimo del box"
+
+#. translators: {amount} is a placeholder; keep it as it is.
+#: src/Frontend/AddToCartRenderer.php:579
+msgid "Remove items worth {amount} to stay within the box value"
+msgstr "Rimuovi articoli per un valore di {amount} per non superare il valore massimo del box"
+
+#: src/Frontend/BuilderPlacement.php:105
+#: src/Modules/Customizer/LayoutCustomizer.php:97
+msgid "Choose the items for your box below"
+msgstr "Scegli qui sotto gli articoli del tuo box"
+
+#: src/Frontend/ItemsEndpoint.php:48
+msgid "This box is not available."
+msgstr "Questo box non è disponibile."
+
+#. translators: {selected} and {size} are placeholders; keep them as they are.
+#: src/Frontend/LayoutSettings.php:64
+msgid "{selected} of {size} selected"
+msgstr "{selected} di {size} selezionati"
+
+#. translators: {remaining} is a placeholder; keep it as it is.
+#: src/Frontend/LayoutSettings.php:66
+msgid "Choose {remaining} more"
+msgstr "Scegline altri {remaining}"
+
+#: src/Frontend/LayoutSettings.php:67
+msgid "Your box is full"
+msgstr "Il tuo box è pieno"
+
+#: src/Frontend/LayoutSettings.php:68 src/Product/BoxProduct.php:372
+msgid "Add box to cart"
+msgstr "Aggiungi il box al carrello"
+
+#: src/Integrations/Plugins/MixAndMatch.php:23
+msgid "Can run alongside: its containers and these boxes are separate product types with their own cart data, so existing products keep working."
+msgstr "Può funzionare in parallelo: i suoi contenitori e questi box sono tipi di prodotto separati con i propri dati del carrello, quindi i prodotti esistenti continuano a funzionare."
+
+#: src/Integrations/Plugins/Multicurrency.php:23
+msgid "Boxes sell in every currency: item prices, box prices, fees and fixed box discounts follow the shopper's currency."
+msgstr "I box si vendono in ogni valuta: i prezzi degli articoli, i prezzi dei box, i supplementi e gli sconti fissi sui box seguono la valuta del cliente."
+
+#: src/Integrations/Plugins/Paperwork.php:35
+msgid "Invoices list a fixed-price box once with its contents; packing slips list every item; gift notes print on the gift receipt."
+msgstr "Le fatture riportano un box a prezzo fisso una sola volta con il suo contenuto; le distinte di imballaggio elencano ogni articolo; i messaggi regalo vengono stampati sullo scontrino regalo."
+
+#: src/Integrations/Plugins/ProductAddons.php:26
+msgid "Options on a box, such as gift wrap or a printed card, are priced on the box line and kept when the box is edited from the cart."
+msgstr "Le opzioni di un box, come la confezione regalo o un biglietto stampato, vengono prezzate sulla riga del box e mantenute quando il box viene modificato dal carrello."
+
+#: src/Integrations/Plugins/ProductBundles.php:22
+msgid "Can run alongside: bundles and boxes are separate product types with their own cart data."
+msgstr "Può funzionare in parallelo: i bundle e i box sono tipi di prodotto separati con i propri dati del carrello."
+
+#: src/Integrations/Plugins/Subscriptions.php:24
+msgid "Boxes are kept out of subscription plans, so shoppers buy them once. Other products keep their plans."
+msgstr "I box sono esclusi dai piani di abbonamento, quindi i clienti li acquistano una sola volta. Gli altri prodotti mantengono i loro piani."
+
+#: src/Integrations/Plugins/TieredPricing.php:26
+msgid "Quantity tiers on a fixed-price box apply by the number of boxes. Items inside a box keep the box's price."
+msgstr "I livelli di quantità di un box a prezzo fisso si applicano in base al numero di box. Gli articoli all'interno di un box mantengono il prezzo del box."
+
+#: src/Integrations/Plugins/TieredPricing.php:57
+msgid "Tiers for items in boxes priced per item"
+msgstr "Livelli per gli articoli nei box con prezzo per articolo"
+
+#: src/Integrations/Plugins/TieredPricing.php:58
+msgid "Items inside a box priced per item follow their own quantity tiers, before the box discount. Off: they use their regular price."
+msgstr "Gli articoli all'interno di un box con prezzo per articolo seguono i propri livelli di quantità, prima dello sconto del box. Disattivato: usano il loro prezzo di listino."
+
+#: src/Integrations/Plugins/Wpml.php:22
+msgid "Translated boxes keep their items, sizes and prices; texts come from the translation files."
+msgstr "I box tradotti mantengono articoli, formati e prezzi; i testi provengono dai file di traduzione."
+
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:26
+msgid "Box-only items"
+msgstr "Articoli solo per box"
+
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:30
+msgid "Mark products or variations as \"Sell only inside a box\": shoppers can choose them in a box but cannot buy them on their own."
+msgstr "Contrassegna prodotti o variazioni come \"Vendi solo all'interno di un box\": i clienti possono sceglierli in un box ma non acquistarli singolarmente."
+
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:56
+msgid "Sell only inside a box"
+msgstr "Vendi solo all'interno di un box"
+
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:57
+msgid "Shoppers can choose this product in a box but cannot buy it on its own. For a variable product, this covers every variation."
+msgstr "I clienti possono scegliere questo prodotto in un box ma non acquistarlo singolarmente. Per un prodotto variabile, vale per ogni variazione."
+
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:87
+msgid "Shoppers can choose this variation in a box but cannot buy it on its own."
+msgstr "I clienti possono scegliere questa variazione in un box ma non acquistarla singolarmente."
+
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:88
+msgid "Only inside a box"
+msgstr "Solo all'interno di un box"
+
+#. translators: %s: links to boxes
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:170
+#, php-format
+msgid "Sold only inside a box. Choose it in: %s"
+msgstr "Venduto solo all'interno di un box. Sceglilo in: %s"
+
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:172
+msgid "Sold only inside a box."
+msgstr "Venduto solo all'interno di un box."
+
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:184
+msgid "Choose in a box"
+msgstr "Scegli in un box"
+
+#. translators: 1: product name, 2: link to a box
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:219
+#, php-format
+msgid "%1$s is sold only inside a box. Choose it in %2$s."
+msgstr "%1$s è venduto solo all'interno di un box. Sceglilo in %2$s."
+
+#. translators: %s: product name
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:223
+#, php-format
+msgid "%s is sold only inside a box."
+msgstr "%s è venduto solo all'interno di un box."
+
+#: src/Modules/Customizer/CustomizerModule.php:20
+msgid "Layout customizer"
+msgstr "Editor del layout"
+
+#: src/Modules/Customizer/CustomizerModule.php:24
+msgid "Choose how the box builder looks, with a live preview: grid or list, columns, images, steppers, counter, colours and wording."
+msgstr "Scegli l'aspetto del configuratore del box, con un'anteprima dal vivo: griglia o elenco, colonne, immagini, pulsanti più/meno, contatore, colori e testi."
+
+#: src/Modules/Customizer/CustomizerModule.php:47
+#: src/Modules/Customizer/LayoutCustomizer.php:95
+msgid "Box builder layout"
+msgstr "Layout del configuratore del box"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:100
+msgid "A box can still choose its own layout and columns on its Box rules tab."
+msgstr "Ogni box può comunque scegliere il proprio layout e le proprie colonne nella sua scheda Regole del box."
+
+#: src/Modules/Customizer/LayoutCustomizer.php:102
+msgid "Priced per item"
+msgstr "Prezzo per articolo"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:103
+msgid "Fixed price"
+msgstr "Prezzo fisso"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:108
+#: views/admin/product/rules.php:151
+msgid "Grid"
+msgstr "Griglia"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:108
+msgid "Cards with images"
+msgstr "Riquadri con immagini"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:109
+#: views/admin/product/rules.php:152
+msgid "List"
+msgstr "Elenco"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:109
+msgid "A table, one item per row"
+msgstr "Una tabella, un articolo per riga"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:112
+msgid "Next to the image"
+msgstr "Accanto all'immagine"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:112
+msgid "Where add to cart usually is"
+msgstr "Dove di solito si trova Aggiungi al carrello"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:113
+msgid "Full width"
+msgstr "Larghezza piena"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:113
+msgid "Under the image, room for more columns"
+msgstr "Sotto l'immagine, con spazio per più colonne"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:123
+msgid "Square"
+msgstr "Quadrato"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:124
+msgid "Portrait"
+msgstr "Verticale"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:125
+msgid "Landscape"
+msgstr "Orizzontale"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:126
+msgid "No images"
+msgstr "Nessuna immagine"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:129
+#: src/Modules/Customizer/LayoutCustomizer.php:134
+#: src/Modules/Customizer/LayoutCustomizer.php:151
+msgid "Hide"
+msgstr "Nascondi"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:130
+#: src/Modules/Customizer/LayoutCustomizer.php:133
+msgid "Show"
+msgstr "Mostra"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:137
+msgid "Steppers"
+msgstr "Pulsanti più/meno"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:137
+msgid "Minus, quantity, plus"
+msgstr "Meno, quantità, più"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:138
+msgid "Tap to add"
+msgstr "Tocca per aggiungere"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:138
+msgid "One Add button, then steppers"
+msgstr "Un pulsante Aggiungi, poi i pulsanti più/meno"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:141
+msgid "Text"
+msgstr "Testo"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:142
+msgid "Progress bar"
+msgstr "Barra di avanzamento"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:143
+msgid "Slots"
+msgstr "Caselle"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:146
+msgid "Stays at the bottom"
+msgstr "Resta in basso"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:147
+msgid "Under the items"
+msgstr "Sotto gli articoli"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:150
+msgid "Show, greyed out"
+msgstr "Mostra in grigio"
+
+#: src/Modules/Customizer/PreviewBox.php:27
+msgid "Sample box"
+msgstr "Box di esempio"
+
+#: src/Modules/Customizer/PreviewBox.php:63
+msgid "Dark chocolate"
+msgstr "Cioccolato fondente"
+
+#: src/Modules/Customizer/PreviewBox.php:64
+msgid "Sea salt caramel"
+msgstr "Caramello al sale marino"
+
+#: src/Modules/Customizer/PreviewBox.php:65
+msgid "Hazelnut praline"
+msgstr "Pralina alla nocciola"
+
+#: src/Modules/Customizer/PreviewBox.php:66
+msgid "Raspberry truffle"
+msgstr "Tartufo al lampone"
+
+#: src/Modules/Customizer/PreviewBox.php:67
+msgid "Espresso bean"
+msgstr "Chicco di caffè"
+
+#: src/Modules/Customizer/PreviewBox.php:68
+msgid "Orange peel"
+msgstr "Scorza d'arancia"
+
+#: src/Modules/Customizer/PreviewBox.php:83
+msgid "A short description of the item, as the product shows it."
+msgstr "Una breve descrizione dell'articolo, come la mostra il prodotto."
+
+#: src/Modules/EditInCart/EditInCartModule.php:34
+msgid "Edit box in cart"
+msgstr "Modifica il box nel carrello"
+
+#: src/Modules/EditInCart/EditInCartModule.php:38
+msgid "An \"Edit box\" link in the cart opens the box with its items chosen, so shoppers can change it without starting again."
+msgstr "Un link \"Modifica box\" nel carrello apre il box con i suoi articoli già scelti, così i clienti possono modificarlo senza ricominciare da capo."
+
+#: src/Modules/EditInCart/EditInCartModule.php:119
+msgid "Update box"
+msgstr "Aggiorna box"
+
+#: src/Modules/EditInCart/EditInCartModule.php:190
+msgid "Your box has been updated."
+msgstr "Il tuo box è stato aggiornato."
+
+#: src/Modules/GiftNote/GiftNoteModule.php:39
+#: src/Modules/GiftNote/GiftNoteModule.php:186
+#: src/Modules/GiftNote/GiftNoteModule.php:216
+#: views/admin/product/rules.php:176
+msgid "Gift note"
+msgstr "Messaggio regalo"
+
+#: src/Modules/GiftNote/GiftNoteModule.php:43
+msgid "Shoppers can add a note to a box. It shows in the cart, the order, e-mails and packing slips. Turn it on per box on its Box rules tab."
+msgstr "I clienti possono aggiungere un messaggio a un box. Compare nel carrello, nell'ordine, nelle e-mail e nelle distinte di imballaggio. Attivalo per ogni box nella sua scheda Regole del box."
+
+#. translators: %d: maximum number of characters
+#: src/Modules/GiftNote/GiftNoteModule.php:109
+#: src/Modules/GiftNote/GiftNoteModule.php:166
+#, php-format
+msgid "The gift note can be at most %d characters long."
+msgstr "Il messaggio regalo può contenere al massimo %d caratteri."
+
+#: src/Modules/Shortcode/ShortcodeModule.php:24
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#. translators: %s: shortcode example
+#: src/Modules/Shortcode/ShortcodeModule.php:29
+#, php-format
+msgid "Put a box builder on any page with %s."
+msgstr "Inserisci un configuratore di box in qualsiasi pagina con %s."
+
+#. translators: 1: quantity, 2: item name
+#: src/Order/OrderItems.php:107
+#, php-format
+msgid "%1$d &times; %2$s"
+msgstr "%1$d &times; %2$s"
+
+#: src/Order/OrderItems.php:125
+msgid "Contents"
+msgstr "Contenuto"
+
+#: src/Order/OrderItems.php:129
+msgid "Part of"
+msgstr "Fa parte di"
+
+#. translators: %s: box name
+#: src/Order/OrderItems.php:284
+#, php-format
+msgid "%s was added without its contents. Add the items that go in the box as separate lines."
+msgstr "%s è stato aggiunto senza il suo contenuto. Aggiungi gli articoli che vanno nel box come righe separate."
+
+#. translators: %s: minimum WooCommerce version
+#: src/Plugin.php:143
+#, php-format
+msgid "U2Code Build a Box needs WooCommerce %s or newer."
+msgstr "U2Code Build a Box richiede WooCommerce %s o una versione successiva."
+
+#: src/Product/BoxProduct.php:364
+msgid "Choose items"
+msgstr "Scegli gli articoli"
+
+#: src/Product/BoxProduct.php:364
+msgid "Read more"
+msgstr "Leggi tutto"
+
+#: src/Product/ProductType.php:25
+msgid "Box (build your own)"
+msgstr "Box (da comporre)"
+
+#: src/Settings/CustomOptions/IncludedLabelOption.php:62
+msgid "A label"
+msgstr "Un'etichetta"
+
+#: src/Settings/CustomOptions/IncludedLabelOption.php:63
+msgid "Nothing"
+msgstr "Niente"
+
+#: src/Settings/CustomOptions/IncludedLabelOption.php:86
+msgid "In the cart"
+msgstr "Nel carrello"
+
+#: src/Settings/CustomOptions/IncludedLabelOption.php:88
+msgid "Beer box"
+msgstr "Box di birre"
+
+#: src/Settings/CustomOptions/IncludedLabelOption.php:91
+msgid "Pale Ale"
+msgstr "Pale Ale"
+
+#: src/Settings/CustomOptions/IncludedLabelOption.php:91
+msgid "Oatmeal Stout"
+msgstr "Oatmeal Stout"
+
+#: src/Settings/CustomOptions/IntegrationOption.php:86
+#: src/Settings/CustomOptions/IntegrationOption.php:180
+msgid "Box options"
+msgstr "Opzioni del box"
+
+#: src/Settings/CustomOptions/IntegrationOption.php:120
+#: views/admin/getting-started.php:140
+msgid "Previous plugins"
+msgstr "Plugin precedenti"
+
+#: src/Settings/CustomOptions/IntegrationOption.php:123
+#: views/admin/getting-started.php:143
+msgid "Next plugins"
+msgstr "Plugin successivi"
+
+#: src/Settings/CustomOptions/IntegrationOption.php:174
+#: src/Settings/CustomOptions/IntegrationOption.php:238
+#: views/admin/getting-started.php:158
+msgid "Active"
+msgstr "Attivo"
+
+#: src/Settings/CustomOptions/IntegrationOption.php:184
+#: views/admin/getting-started.php:164
+msgid "Activate"
+msgstr "Attiva"
+
+#. translators: %s: plugin name
+#: src/Settings/CustomOptions/IntegrationOption.php:187
+#: views/admin/getting-started.php:167
+#, php-format
+msgid "Install %s"
+msgstr "Installa %s"
+
+#. translators: %s: plugin name
+#: src/Settings/CustomOptions/IntegrationOption.php:188
+#: views/admin/getting-started.php:168
+msgid "Install and activate"
+msgstr "Installa e attiva"
+
+#: src/Settings/CustomOptions/IntegrationOption.php:191
+#: views/admin/getting-started.php:170
+msgid "Learn more"
+msgstr "Scopri di più"
+
+#. translators: %s: plugin name
+#: src/Settings/CustomOptions/IntegrationOption.php:218
+#, php-format
+msgid "Integration with %s"
+msgstr "Integrazione con %s"
+
+#: src/Settings/CustomOptions/IntegrationOption.php:231
+msgid "Inactive"
+msgstr "Inattivo"
+
+#: src/Settings/CustomOptions/IntegrationOption.php:235
+msgid "Not installed"
+msgstr "Non installato"
+
+#: src/Settings/CustomOptions/ModuleOption.php:42
+msgid "Save changes to apply"
+msgstr "Salva le modifiche per applicarle"
+
+#: src/Settings/CustomOptions/SwitchRowOption.php:45
+msgid "On"
+msgstr "Attivato"
+
+#: src/Settings/CustomOptions/SwitchRowOption.php:46
+msgid "Off"
+msgstr "Disattivato"
+
+#: src/Settings/CustomOptions/TeaserOption.php:37
+#: src/Settings/Sections/AdvancedSection.php:126
+#: views/admin/product/rules.php:191 views/admin/settings/header.php:22
+msgid "Premium"
+msgstr "Premium"
+
+#: src/Settings/CustomOptions/TeaserOption.php:41
+#: views/admin/product/rules.php:194
+msgid "Upgrade"
+msgstr "Passa a Premium"
+
+#: src/Settings/CustomOptions/UtilitiesOption.php:118
+msgid "A lookup table of which boxes contain each product, variation and category. It keeps boxes up to date when a product changes. It is filled when a box is saved."
+msgstr "Una tabella di riferimento che indica quali box contengono ogni prodotto, variazione e categoria. Mantiene aggiornati i box quando un prodotto cambia. Viene compilata quando si salva un box."
+
+#: src/Settings/CustomOptions/UtilitiesOption.php:120
+msgid "Status"
+msgstr "Stato"
+
+#: src/Settings/CustomOptions/UtilitiesOption.php:123
+msgid "Ready"
+msgstr "Pronta"
+
+#: src/Settings/CustomOptions/UtilitiesOption.php:123
+msgid "Not created"
+msgstr "Non creata"
+
+#: src/Settings/CustomOptions/UtilitiesOption.php:126
+msgid "Deactivate and activate the plugin to create it."
+msgstr "Disattiva e riattiva il plugin per crearla."
+
+#: src/Settings/CustomOptions/UtilitiesOption.php:129
+msgid "Table"
+msgstr "Tabella"
+
+#: src/Settings/CustomOptions/UtilitiesOption.php:131
+msgid "Rows"
+msgstr "Righe"
+
+#: src/Settings/Sections/AdvancedSection.php:37
+msgid "Advanced"
+msgstr "Avanzate"
+
+#: src/Settings/Sections/AdvancedSection.php:52
+msgid "Utilities"
+msgstr "Utilità"
+
+#: src/Settings/Sections/AdvancedSection.php:53
+msgid "Clean up the plugin's data and check the box index."
+msgstr "Pulisci i dati del plugin e controlla l'indice dei box."
+
+#: src/Settings/Sections/AdvancedSection.php:61
+msgid "When the plugin is deleted"
+msgstr "Quando il plugin viene eliminato"
+
+#: src/Settings/Sections/AdvancedSection.php:64
+msgid "Data clean up"
+msgstr "Pulizia dei dati"
+
+#: src/Settings/Sections/AdvancedSection.php:68
+#: src/Settings/Sections/AdvancedSection.php:85
+msgid "Box index"
+msgstr "Indice dei box"
+
+#: src/Settings/Sections/AdvancedSection.php:74
+msgid "Delete data on uninstall"
+msgstr "Elimina i dati alla disinstallazione"
+
+#: src/Settings/Sections/AdvancedSection.php:75
+msgid "When the plugin is deleted, also delete its settings and box data. Orders are never deleted."
+msgstr "Quando il plugin viene eliminato, elimina anche le sue impostazioni e i dati dei box. Gli ordini non vengono mai eliminati."
+
+#: src/Settings/Sections/AdvancedSection.php:114
+msgid "Box builder"
+msgstr "Configuratore del box"
+
+#: src/Settings/Sections/AdvancedSection.php:120
+msgid "Catalogue"
+msgstr "Catalogo"
+
+#: src/Settings/Sections/AdvancedSection.php:164
+msgid "Modules"
+msgstr "Moduli"
+
+#: src/Settings/Sections/AdvancedSection.php:165
+msgid "Turn off the features your store does not use. A module that is off adds nothing to your store."
+msgstr "Disattiva le funzionalità che il tuo negozio non usa. Un modulo disattivato non aggiunge nulla al tuo negozio."
+
+#: src/Settings/Sections/GeneralSection.php:21
+msgid "General"
+msgstr "Generale"
+
+#: src/Settings/Sections/GeneralSection.php:27
+msgid "Cart and orders"
+msgstr "Carrello e ordini"
+
+#: src/Settings/Sections/GeneralSection.php:28
+msgid "How boxes and the items inside them show in the cart, at checkout and in orders."
+msgstr "Come appaiono i box e i loro articoli nel carrello, alla cassa e negli ordini."
+
+#: src/Settings/Sections/GeneralSection.php:35
+msgid "Items in a fixed-price box"
+msgstr "Articoli in un box a prezzo fisso"
+
+#: src/Settings/Sections/GeneralSection.php:36
+msgid "The box has one price, so its items show this in place of a price: in the cart, at checkout, in orders and in e-mails."
+msgstr "Il box ha un unico prezzo, quindi i suoi articoli mostrano questo al posto del prezzo: nel carrello, alla cassa, negli ordini e nelle e-mail."
+
+#: src/Settings/Sections/GeneralSection.php:42
+msgid "Count a box as one item"
+msgstr "Conta un box come un solo articolo"
+
+#: src/Settings/Sections/GeneralSection.php:43
+msgid "The cart item count shows boxes, not the items inside them."
+msgstr "Il conteggio degli articoli nel carrello mostra i box, non gli articoli al loro interno."
+
+#: src/Settings/Sections/IntegrationsSection.php:32
+#: views/admin/getting-started.php:199
+msgid "Integrations"
+msgstr "Integrazioni"
+
+#: src/Settings/Sections/IntegrationsSection.php:54
+msgid "U2Code plugins"
+msgstr "Plugin U2Code"
+
+#: src/Settings/Sections/IntegrationsSection.php:55
+msgid "More free plugins from the makers of Build a Box."
+msgstr "Altri plugin gratuiti dai creatori di Build a Box."
+
+#: src/Settings/Sections/IntegrationsSection.php:66
+msgid "Compatibility"
+msgstr "Compatibilità"
+
+#: src/Settings/Sections/IntegrationsSection.php:67
+msgid "Other plugins that change prices, options or orders. Each integration runs only while its plugin is active."
+msgstr "Altri plugin che modificano prezzi, opzioni o ordini. Ogni integrazione funziona solo mentre il relativo plugin è attivo."
+
+#: src/Settings/Sections/IntegrationsSection.php:70
+msgid "Box and bundle plugins"
+msgstr "Plugin per box e bundle"
+
+#: src/Settings/Sections/IntegrationsSection.php:71
+msgid "Other plugins that sell bundles or boxes. Their products keep working next to yours."
+msgstr "Altri plugin che vendono bundle o box. I loro prodotti continuano a funzionare accanto ai tuoi."
+
+#: src/Settings/Sections/IntegrationsSection.php:74
+msgid "Translation"
+msgstr "Traduzione"
+
+#: src/Settings/SettingsPage.php:24 views/admin/settings/header.php:20
+#: views/admin/settings/welcome.php:24
+msgid "Build a Box"
+msgstr "Build a Box"
+
+#: src/Settings/SuitePlugins.php:21
+msgid "Quantity discounts and tier prices. Tiers on a fixed-price box count boxes; items inside keep the box price."
+msgstr "Sconti per quantità e prezzi a scaglioni. I livelli di un box a prezzo fisso contano i box; gli articoli al suo interno mantengono il prezzo del box."
+
+#: src/Settings/SuitePlugins.php:29
+msgid "Paid options such as gift wrap or a printed card, priced on the box with live totals."
+msgstr "Opzioni a pagamento come la confezione regalo o un biglietto stampato, prezzate sul box con totali in tempo reale."
+
+#: src/Settings/SuitePlugins.php:37
+msgid "Sell in several currencies. Box and item prices follow the exchange rate, and the order is placed in the shopper's currency."
+msgstr "Vendi in più valute. I prezzi dei box e degli articoli seguono il tasso di cambio e l'ordine viene effettuato nella valuta del cliente."
+
+#: src/Settings/SuitePlugins.php:45
+msgid "Invoices, credit notes and packing slips with gap-free numbering and a visual template designer."
+msgstr "Fatture, note di credito e distinte di imballaggio con numerazione senza interruzioni e un editor visivo dei modelli."
+
+#: src/Settings/SuitePlugins.php:53
+msgid "Change many prices at once by percentage, amount or formula, and preview before applying."
+msgstr "Modifica molti prezzi in una volta sola per percentuale, importo o formula, con un'anteprima prima di applicarli."
+
+#: views/admin/getting-started.php:44
+msgid "Getting started with Build a Box"
+msgstr "Primi passi con Build a Box"
+
+#. translators: 1: steps done, 2: steps in total, 3: "N steps left"
+#: views/admin/getting-started.php:51
+#, php-format
+msgid "%1$d of %2$d steps done, %3$s"
+msgstr "Passaggi completati: %1$d di %2$d, %3$s"
+
+#. translators: %d: steps not done yet
+#: views/admin/getting-started.php:55
+#, php-format
+msgid "%d step left"
+msgid_plural "%d steps left"
+msgstr[0] "%d passaggio rimanente"
+msgstr[1] "%d passaggi rimanenti"
+
+#. translators: %d: steps in total
+#: views/admin/getting-started.php:60
+#, php-format
+msgid "All %d steps done. Your boxes are ready to sell."
+msgstr "Tutti i %d passaggi sono completati. I tuoi box sono pronti per la vendita."
+
+#: views/admin/getting-started.php:65
+msgid "Setup marked as done"
+msgstr "Configurazione segnata come completata"
+
+#: views/admin/getting-started.php:66
+msgid "Show the steps again"
+msgstr "Mostra di nuovo i passaggi"
+
+#: views/admin/getting-started.php:70
+msgid "Mark setup as done"
+msgstr "Segna la configurazione come completata"
+
+#: views/admin/getting-started.php:77 views/admin/settings/header.php:46
+msgid "Contact us"
+msgstr "Contattaci"
+
+#: views/admin/getting-started.php:107
+msgid "skipped"
+msgstr "saltato"
+
+#: views/admin/getting-started.php:109
+msgid "optional"
+msgstr "facoltativo"
+
+#: views/admin/getting-started.php:112
+msgid "(done)"
+msgstr "(completato)"
+
+#: views/admin/getting-started.php:124
+msgid "Undo skip"
+msgstr "Ripristina il passaggio"
+
+#: views/admin/getting-started.php:126
+msgid "Skip this step"
+msgstr "Salta questo passaggio"
+
+#: views/admin/getting-started.php:137
+msgid "Pairs with Build a Box"
+msgstr "Si abbina a Build a Box"
+
+#: views/admin/getting-started.php:139
+msgid "All integrations"
+msgstr "Tutte le integrazioni"
+
+#: views/admin/getting-started.php:183
+msgid "Good to know"
+msgstr "Buono a sapersi"
+
+#: views/admin/getting-started.php:201
+msgid "Leave a review"
+msgstr "Lascia una recensione"
+
+#: views/admin/product/contents.php:27
+msgid "Categories and tags (updates itself as you add products)"
+msgstr "Categorie e tag (si aggiorna da solo quando aggiungi prodotti)"
+
+#: views/admin/product/contents.php:36
+msgid "Add items"
+msgstr "Aggiungi articoli"
+
+#: views/admin/product/contents.php:44
+msgid "Items in this box"
+msgstr "Articoli in questo box"
+
+#: views/admin/product/contents.php:47
+msgid "Order"
+msgstr "Ordine"
+
+#: views/admin/product/contents.php:56
+msgid "No items yet. Search above to add the products shoppers choose from."
+msgstr "Nessun articolo per ora. Cerca qui sopra per aggiungere i prodotti tra cui i clienti scelgono."
+
+#: views/admin/product/contents.php:88
+msgid "A minimum makes an item part of every box. Leave the maximum empty for no limit."
+msgstr "Con un minimo, l'articolo fa parte di ogni box. Lascia vuoto il massimo per non avere limiti."
+
+#: views/admin/product/contents.php:111
+msgid "Leave out"
+msgstr "Escludi"
+
+#: views/admin/product/contents.php:113
+msgid "Products or variations to leave out"
+msgstr "Prodotti o variazioni da escludere"
+
+#: views/admin/product/contents.php:124
+msgid "Maximum of each item"
+msgstr "Massimo per articolo"
+
+#: views/admin/product/contents.php:142
+msgid "Show items"
+msgstr "Mostra gli articoli"
+
+#: views/admin/product/contents.php:145
+msgid "In the order you added them"
+msgstr "Nell'ordine in cui li hai aggiunti"
+
+#: views/admin/product/contents.php:146
+msgid "By name"
+msgstr "Per nome"
+
+#: views/admin/product/contents.php:147
+msgid "By price, lowest first"
+msgstr "Per prezzo, dal più basso"
+
+#: views/admin/product/contents.php:148
+msgid "By the products' menu order"
+msgstr "Secondo l'ordine del menu dei prodotti"
+
+#: views/admin/product/rules.php:27
+msgid "An exact number of items"
+msgstr "Un numero esatto di articoli"
+
+#: views/admin/product/rules.php:28
+msgid "A range of items"
+msgstr "Un intervallo di articoli"
+
+#: views/admin/product/rules.php:35
+msgid "Items (minimum for a range)"
+msgstr "Articoli (minimo per un intervallo)"
+
+#: views/admin/product/rules.php:47
+msgid "Maximum items"
+msgstr "Numero massimo di articoli"
+
+#: views/admin/product/rules.php:69
+msgid "One fixed price for the box"
+msgstr "Un prezzo fisso per il box"
+
+#: views/admin/product/rules.php:70
+msgid "The sum of the chosen items"
+msgstr "La somma degli articoli scelti"
+
+#: views/admin/product/rules.php:73
+msgid "A fixed price uses the Regular and Sale price on the General tab."
+msgstr "Un prezzo fisso usa il Prezzo di listino e il Prezzo in offerta della scheda Generale."
+
+#: views/admin/product/rules.php:79
+msgid "Box discount"
+msgstr "Sconto sul box"
+
+#: views/admin/product/rules.php:83
+msgid "No discount"
+msgstr "Nessuno sconto"
+
+#: views/admin/product/rules.php:85
+msgid "Fixed amount off the box"
+msgstr "Importo fisso scontato dal box"
+
+#: views/admin/product/rules.php:92
+msgid "Discount"
+msgstr "Sconto"
+
+#. translators: %s: currency symbol
+#: views/admin/product/rules.php:102
+#, php-format
+msgid "Box fee (%s)"
+msgstr "Supplemento del box (%s)"
+
+#: views/admin/product/rules.php:107
+msgid "Added to every box, for example for packaging."
+msgstr "Aggiunto a ogni box, ad esempio per l'imballaggio."
+
+#: views/admin/product/rules.php:118
+msgid "Shipping"
+msgstr "Spedizione"
+
+#: views/admin/product/rules.php:121
+msgid "Packed together in one box"
+msgstr "Imballati insieme in un unico box"
+
+#: views/admin/product/rules.php:122
+msgid "Each item ships on its own"
+msgstr "Ogni articolo viene spedito separatamente"
+
+#: views/admin/product/rules.php:123
+msgid "Nothing ships"
+msgstr "Nessuna spedizione"
+
+#: views/admin/product/rules.php:130
+msgid "Shipping weight"
+msgstr "Peso di spedizione"
+
+#: views/admin/product/rules.php:134
+msgid "The box's own weight (Shipping tab)"
+msgstr "Il peso del box stesso (scheda Spedizione)"
+
+#: views/admin/product/rules.php:135
+msgid "The box's weight plus the items inside"
+msgstr "Il peso del box più quello degli articoli al suo interno"
+
+#: views/admin/product/rules.php:147 assets/build/admin/customizer.js:1
+msgid "Layout"
+msgstr "Layout"
+
+#: views/admin/product/rules.php:150 views/admin/product/rules.php:162
+msgid "Store default"
+msgstr "Predefinito del negozio"
+
+#: views/admin/product/rules.php:159
+msgid "Grid columns"
+msgstr "Colonne della griglia"
+
+#: views/admin/product/rules.php:178
+msgid "Let shoppers add a note for the recipient"
+msgstr "Consenti ai clienti di aggiungere un messaggio per il destinatario"
+
+#: views/admin/settings/header.php:22
+msgid "Free"
+msgstr "Gratuito"
+
+#: views/admin/settings/header.php:31
+msgid "Continue"
+msgstr "Continua"
+
+#: views/admin/settings/header.php:41
+msgid "Upgrade to premium"
+msgstr "Passa a Premium"
+
+#. translators: %s: plugin name
+#: views/admin/settings/welcome.php:23
+#, php-format
+msgid "Thanks for installing %s!"
+msgstr "Grazie per aver installato %s!"
+
+#. translators: %s: link to a new box product
+#: views/admin/settings/welcome.php:35
+#, php-format
+msgid "Create %s, pick the items shoppers can choose from and set how many go in the box."
+msgstr "Crea %s, seleziona gli articoli tra cui i clienti possono scegliere e imposta quanti ne entrano nel box."
+
+#: views/admin/settings/welcome.php:36
+msgid "a box product"
+msgstr "un prodotto box"
+
+#: views/admin/settings/welcome.php:51
+msgid "Dismiss"
+msgstr "Ignora"
+
+#: views/frontend/add-to-cart/box.php:79
+msgid "Show more items"
+msgstr "Mostra altri articoli"
+
+#: views/frontend/add-to-cart/box.php:81
+msgid "Start over"
+msgstr "Ricomincia"
+
+#: views/frontend/box/gift-note.php:17
+msgid "Gift note (optional)"
+msgstr "Messaggio regalo (facoltativo)"
+
+#. translators: %d: maximum number of characters
+#: views/frontend/box/gift-note.php:23
+#, php-format
+msgid "Up to %d characters."
+msgstr "Fino a %d caratteri."
+
+#. translators: %d: minimum quantity
+#: views/frontend/box/item-card.php:39 views/frontend/box/item-row.php:36
+#, php-format
+msgid "At least %d in every box"
+msgstr "Almeno %d in ogni box"
+
+#: views/frontend/box/layout-list.php:29
+msgid "Quantity"
+msgstr "Quantità"
+
+#. translators: %s: item name
+#: views/frontend/box/quantity.php:21
+#, php-format
+msgid "Remove one %s"
+msgstr "Rimuovi un'unità di %s"
+
+#. translators: %s: item name
+#: views/frontend/box/quantity.php:23
+#, php-format
+msgid "%s quantity"
+msgstr "Quantità di %s"
+
+#. translators: %s: item name
+#: views/frontend/box/quantity.php:34
+#, php-format
+msgid "Add one %s"
+msgstr "Aggiungi un'unità di %s"
+
+#: views/frontend/box/quantity.php:36
+msgid "Add"
+msgstr "Aggiungi"
+
+#: views/frontend/box/summary.php:24
+msgid "Box total:"
+msgstr "Totale del box:"
+
+#: views/frontend/cart/edit-link.php:14
+msgid "Edit box"
+msgstr "Modifica box"
+
+#: assets/build/admin/customizer.js:1
+msgid "Theme default"
+msgstr "Predefinito del tema"
+
+#: assets/build/admin/customizer.js:1
+msgid "Use the theme colour"
+msgstr "Usa il colore del tema"
+
+#: assets/build/admin/customizer.js:1
+msgid "Product page"
+msgstr "Pagina prodotto"
+
+#: assets/build/admin/customizer.js:1
+msgid "Preview size"
+msgstr "Dimensione dell'anteprima"
+
+#: assets/build/admin/customizer.js:1
+msgid "Desktop"
+msgstr "Desktop"
+
+#: assets/build/admin/customizer.js:1
+msgid "Phone"
+msgstr "Telefono"
+
+#: assets/build/admin/customizer.js:1
+msgid "Box builder preview"
+msgstr "Anteprima del configuratore del box"
+
+#: assets/build/admin/customizer.js:1
+msgid "The preview could not be rendered."
+msgstr "Impossibile generare l'anteprima."
+
+#: assets/build/admin/customizer.js:1
+msgid "A sample box with six items. Your product pages may look a little different, depending on your theme."
+msgstr "Un box di esempio con sei articoli. Le tue pagine prodotto potrebbero apparire leggermente diverse, a seconda del tema."
+
+#: assets/build/admin/customizer.js:1
+msgid "Counter"
+msgstr "Contatore"
+
+#: assets/build/admin/customizer.js:1
+msgid "Still to choose"
+msgstr "Ancora da scegliere"
+
+#: assets/build/admin/customizer.js:1
+msgid "Box is full"
+msgstr "Box pieno"
+
+#: assets/build/admin/customizer.js:1
+msgid "Add button"
+msgstr "Pulsante di aggiunta"
+
+#: assets/build/admin/customizer.js:1
+msgid "Items as"
+msgstr "Mostra gli articoli come"
+
+#: assets/build/admin/customizer.js:1
+msgid "Place the builder"
+msgstr "Posizione del configuratore"
+
+#: assets/build/admin/customizer.js:1
+msgid "Columns on wide screens"
+msgstr "Colonne su schermi larghi"
+
+#: assets/build/admin/customizer.js:1
+msgid "Fewer on narrow screens, so cards never get too small."
+msgstr "Meno sugli schermi stretti, così i riquadri non diventano mai troppo piccoli."
+
+#: assets/build/admin/customizer.js:1
+msgid "Next to the image most themes have room for 3 or 4; choose Full width above for 5 or 6."
+msgstr "Accanto all'immagine la maggior parte dei temi ha spazio per 3 o 4 colonne; scegli Larghezza piena qui sopra per 5 o 6."
+
+#: assets/build/admin/customizer.js:1
+msgid "Columns on phones"
+msgstr "Colonne su telefono"
+
+#: assets/build/admin/customizer.js:1
+msgid "Images"
+msgstr "Immagini"
+
+#: assets/build/admin/customizer.js:1
+msgid "Item prices"
+msgstr "Prezzi degli articoli"
+
+#: assets/build/admin/customizer.js:1
+msgid "Always hidden in boxes with a fixed price."
+msgstr "Sempre nascosti nei box a prezzo fisso."
+
+#: assets/build/admin/customizer.js:1
+msgid "Short description"
+msgstr "Breve descrizione"
+
+#: assets/build/admin/customizer.js:1
+msgid "Sold-out items"
+msgstr "Articoli esauriti"
+
+#: assets/build/admin/customizer.js:1
+msgid "Choosing items"
+msgstr "Scelta degli articoli"
+
+#: assets/build/admin/customizer.js:1
+msgid "Quantity control"
+msgstr "Controllo della quantità"
+
+#: assets/build/admin/customizer.js:1
+msgid "Summary on phones"
+msgstr "Riepilogo su telefono"
+
+#: assets/build/admin/customizer.js:1
+msgid "The count, the total and the add button can stay in view while shoppers scroll."
+msgstr "Il conteggio, il totale e il pulsante di aggiunta possono restare visibili mentre i clienti scorrono la pagina."
+
+#: assets/build/admin/customizer.js:1
+msgid "Colours"
+msgstr "Colori"
+
+#: assets/build/admin/customizer.js:1
+msgid "Accent"
+msgstr "Colore d'accento"
+
+#: assets/build/admin/customizer.js:1
+msgid "Progress, chosen items and counts."
+msgstr "Avanzamento, articoli scelti e conteggi."
+
+#: assets/build/admin/customizer.js:1
+msgid "Buttons"
+msgstr "Pulsanti"
+
+#: assets/build/admin/customizer.js:1
+msgid "Wording"
+msgstr "Testi"
+
+#: assets/build/admin/customizer.js:1
+msgid "Leave a field empty to use the default, in the shopper's language."
+msgstr "Lascia un campo vuoto per usare il testo predefinito, nella lingua del cliente."
+
+#: assets/build/admin/customizer.js:1
+msgid "{selected} is the number chosen, {size} the box size."
+msgstr "{selected} è il numero scelto, {size} il formato del box."
+
+#: assets/build/admin/customizer.js:1
+msgid "{remaining} is how many are still needed."
+msgstr "{remaining} è quanti ne mancano ancora."
+
+#: assets/build/admin/customizer.js:1
+msgid "Unsaved changes"
+msgstr "Modifiche non salvate"
+
+#: assets/build/admin/customizer.js:1
+msgid "Save changes"
+msgstr "Salva le modifiche"

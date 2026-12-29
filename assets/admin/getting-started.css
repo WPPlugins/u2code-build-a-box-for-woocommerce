@@ -1,0 +1,101 @@
+/* U2Code Build a Box: Getting started page. Loaded on that page only. */
+.u2code-bab-gs { max-width: 1120px; margin: 24px auto 40px; color: #1d2327; font-size: 14px; line-height: 1.5; }
+.u2code-bab-gs a { text-decoration: none; }
+.u2code-bab-gs .wp-header-end { display: none; }
+
+/* Head: progress ring, title, actions. */
+.u2code-bab-gs__head { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+.u2code-bab-gs__title { min-width: 0; }
+.u2code-bab-gs__head h1 { margin: 0 0 4px; padding: 0; font-size: 24px; font-weight: 600; line-height: 1.25; }
+.u2code-bab-gs__head p { margin: 0; color: #50575e; font-size: 14px; }
+.u2code-bab-gs__head-actions { display: flex; flex: 0 0 auto; gap: 8px; margin-left: auto; }
+.u2code-bab-gs__ring { position: relative; flex: 0 0 56px; width: 56px; height: 56px; }
+.u2code-bab-gs__ring svg { width: 56px; height: 56px; transform: rotate(-90deg); }
+.u2code-bab-gs__ring circle { fill: none; stroke-width: 3.5; }
+.u2code-bab-gs__ring-track { stroke: #dcdcde; }
+.u2code-bab-gs__ring-bar { stroke: var(--wp-admin-theme-color, #2271b1); stroke-linecap: round; }
+.u2code-bab-gs__ring--complete .u2code-bab-gs__ring-bar { stroke: #00a32a; }
+.u2code-bab-gs__ring-value { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.u2code-bab-gs__muted, .u2code-bab-gs__muted a { color: #787c82; }
+.u2code-bab-gs__muted a { text-decoration: underline; }
+.u2code-bab-gs__muted a:hover { color: #1d2327; }
+
+/* Body: steps and plugins, tips at the side. */
+.u2code-bab-gs__body { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 20px; align-items: start; }
+.u2code-bab-gs__card { margin-bottom: 16px; padding: 6px 24px; border: 1px solid #dcdcde; border-radius: 8px; background: #fff; }
+.u2code-bab-gs__card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 -24px 16px; padding: 12px 24px; border-bottom: 1px solid #f0f0f1; }
+.u2code-bab-gs__card-head h2 { margin: 0; font-size: 15px; font-weight: 600; }
+.u2code-bab-gs__card-head a { font-size: 13px; }
+
+/* Steps. */
+.u2code-bab-gs__steps { margin: 0; padding: 0; list-style: none; }
+.u2code-bab-gs__step { display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; gap: 14px; align-items: center; margin: 0; padding: 16px 0; border-top: 1px solid #f0f0f1; }
+.u2code-bab-gs__step:first-child { border-top: 0; }
+.u2code-bab-gs__mark { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 28px; height: 28px; border: 2px solid #c3c4c7; border-radius: 50%; color: #50575e; font-size: 13px; font-weight: 600; }
+.u2code-bab-gs__mark svg { width: 14px; height: 14px; }
+.u2code-bab-gs__step.is-next .u2code-bab-gs__mark { border-color: var(--wp-admin-theme-color, #2271b1); color: var(--wp-admin-theme-color, #2271b1); }
+.u2code-bab-gs__step.is-done .u2code-bab-gs__mark { border-color: #00a32a; background: #00a32a; color: #fff; }
+.u2code-bab-gs__step.is-skipped .u2code-bab-gs__mark { border-color: #a7aaad; background: #a7aaad; }
+.u2code-bab-gs__step h2 { margin: 0 0 2px; padding: 0; font-size: 14px; font-weight: 600; line-height: 1.4; }
+.u2code-bab-gs__step h2 small { margin-left: 6px; color: #787c82; font-size: 12px; font-weight: 400; }
+.u2code-bab-gs__step p { margin: 0; color: #50575e; }
+.u2code-bab-gs__step.is-done h2 { color: #50575e; }
+.u2code-bab-gs__action { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; min-width: 150px; text-align: right; }
+.u2code-bab-gs__action .button { margin: 0; }
+.u2code-bab-gs__action .u2code-bab-gs__muted { font-size: 12px; }
+.u2code-bab-gs__skip { color: #787c82; font-size: 12px; text-decoration: underline !important; }
+.u2code-bab-gs__skip:hover { color: #1d2327; }
+
+/* The other U2Code plugins: a gallery, two at a time, moved with the arrows or by swiping (assets/admin/slider.js). */
+.u2code-bab-gs__card-head .u2code-bab-gs__gallery-nav { display: flex; align-items: center; gap: 6px; }
+.u2code-bab-gs__gallery-nav > a { margin-right: 8px; }
+.u2code-bab-gs__gallery.is-static .u2code-bab-gs__arrow { display: none; }
+.u2code-bab-gs__arrow { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; padding: 0; border: 1px solid #c3c4c7; border-radius: 4px; background: #fff; color: #1d2327; cursor: pointer; }
+.u2code-bab-gs__arrow:hover:not(:disabled) { border-color: var(--wp-admin-theme-color, #2271b1); color: var(--wp-admin-theme-color, #2271b1); }
+.u2code-bab-gs__arrow:focus-visible { outline: 2px solid var(--wp-admin-theme-color, #2271b1); outline-offset: 1px; }
+.u2code-bab-gs__arrow:disabled { opacity: .4; cursor: default; }
+.u2code-bab-gs__arrow svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.rtl .u2code-bab-gs__arrow svg { transform: scaleX(-1); }
+.u2code-bab-gs__plugins { display: grid; grid-auto-flow: column; grid-auto-columns: calc(50% - 16px); gap: 32px; align-items: stretch; margin: 0 0 18px; padding: 0 0 2px; list-style: none; overflow-x: auto; overscroll-behavior-x: contain; scroll-behavior: smooth; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.u2code-bab-gs__plugins::-webkit-scrollbar { display: none; }
+.u2code-bab-gs__plugins:focus-visible { outline: 2px solid var(--wp-admin-theme-color, #2271b1); outline-offset: 4px; }
+.u2code-bab-gs__plugin { display: grid; grid-template-columns: 36px minmax(0, 1fr); grid-template-rows: auto 1fr auto; gap: 2px 12px; margin: 0; scroll-snap-align: start; }
+.u2code-bab-gs__plugin img { grid-row: 1 / span 3; width: 36px; height: 36px; border-radius: 8px; }
+.u2code-bab-gs__plugin-name { grid-column: 2; font-weight: 600; }
+.u2code-bab-gs__plugin p { grid-column: 2; margin: 0; color: #50575e; font-size: 13px; }
+.u2code-bab-gs__plugin-action { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; grid-column: 2; align-self: end; min-height: 32px; margin-top: 8px; font-size: 13px; }
+.u2code-bab-gs__plugin-action .button { margin: 0; }
+.u2code-bab-gs__active { display: inline-flex; align-items: center; gap: 4px; color: #008a20; font-weight: 600; }
+
+/* Tips. */
+.u2code-bab-gs__tips { display: grid; gap: 14px; margin: 0 0 18px; padding: 0; list-style: none; }
+.u2code-bab-gs__tips li { margin: 0; }
+.u2code-bab-gs__tips a { display: block; margin-bottom: 2px; font-weight: 600; }
+.u2code-bab-gs__tips span { color: #50575e; font-size: 13px; }
+.u2code-bab-gs__tips code { padding: 1px 4px; border-radius: 3px; font-size: 12px; }
+
+.u2code-bab-gs__foot { display: flex; flex-wrap: wrap; gap: 8px 20px; padding: 4px 4px 0; font-size: 13px; }
+.u2code-bab-gs__foot a { color: #787c82; }
+.u2code-bab-gs__foot a:hover { color: #1d2327; }
+
+@media (max-width: 1100px) {
+	/* Stacked, the cards' own bottom margin spaces them. */
+	.u2code-bab-gs__body { grid-template-columns: minmax(0, 1fr); row-gap: 0; }
+	.u2code-bab-gs__tips { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.u2code-bab-gs__plugins { scroll-behavior: auto; }
+}
+
+@media (max-width: 782px) {
+	.u2code-bab-gs { margin-top: 12px; }
+	.u2code-bab-gs__head { flex-wrap: wrap; }
+	.u2code-bab-gs__head-actions { flex-basis: 100%; margin-left: 0; }
+	.u2code-bab-gs__card { padding: 6px 16px; }
+	.u2code-bab-gs__card-head { margin: 0 -16px 16px; padding: 12px 16px; }
+	.u2code-bab-gs__step { grid-template-columns: 32px minmax(0, 1fr); }
+	.u2code-bab-gs__action { grid-column: 2; align-items: flex-start; min-width: 0; text-align: left; }
+	.u2code-bab-gs__tips { grid-template-columns: minmax(0, 1fr); }
+	.u2code-bab-gs__plugins { grid-auto-columns: 85%; gap: 20px; }
+}

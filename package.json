@@ -1,0 +1,14 @@
+{
+  "name": "u2code-build-a-box-for-woocommerce",
+  "private": true,
+  "description": "Build sources for the JavaScript and CSS shipped in assets/build/.",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "wp-scripts build js-source/frontend/builder.js --output-path=assets/build/frontend && wp-scripts build js-source/blocks/cart-filters.js --output-path=assets/build/blocks && wp-scripts build customizer=./js-source/admin/customizer/index.js --output-path=assets/build/admin",
+    "start": "wp-scripts start js-source/frontend/builder.js --output-path=assets/build/frontend"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^32.0.0",
+    "playwright-core": "^1.66.1"
+  }
+}

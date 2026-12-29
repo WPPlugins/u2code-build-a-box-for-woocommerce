@@ -1,0 +1,178 @@
+/* U2Code Build a Box: frontend styles. Loaded only where a box form shows and on cart, checkout and account pages. */
+/* WooCommerce's Add to Cart form block lays form.cart out as a grid of quantity and button; a box form is a block. */
+body form.cart.u2code-bab-form,
+.wp-block-woocommerce-add-to-cart-form form.cart.u2code-bab-form { display: block; }
+
+/* Full-width position: under the product image and summary, before the tabs or details. */
+.u2code-bab-wide { clear: both; width: 100%; margin: 0 0 2.5em; padding-top: 1em; }
+.u2code-bab-pointer { margin: 1em 0; }
+
+/* Builder. Layout values arrive as custom properties on the form; colours inherit the theme unless set. */
+.u2code-bab-form {
+	--u2code-bab-gap: 1rem;
+	--u2code-bab-line: rgba(0, 0, 0, .14);
+	--u2code-bab-soft: rgba(0, 0, 0, .04);
+	--u2code-bab-accent-color: var(--u2code-bab-accent, currentColor);
+	display: block;
+	width: 100%;
+}
+.u2code-bab-form .u2code-bab-intro { display: flex; flex-wrap: wrap; align-items: center; gap: .5em .75em; margin-bottom: 1em; }
+.u2code-bab-form .u2code-bab-size { font-weight: 600; margin: 0; }
+.u2code-bab-form .u2code-bab-extras { display: flex; flex-wrap: wrap; gap: .4em; margin: 0; padding: 0; list-style: none; }
+.u2code-bab-form .u2code-bab-extras li { margin: 0; padding: .3em .8em; border-radius: 1.5em; background: rgba(0, 0, 0, .06); font-size: .85em; line-height: 1.4; }
+
+/* Status: count, bar or slots, message. */
+/* The count and the message share a line above the bar; a long message wraps next to the count. */
+.u2code-bab-status { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 1em; align-items: baseline; margin: 0 0 1.1em; }
+form.u2code-bab-form .u2code-bab-status p { margin: 0; }
+.u2code-bab-status__count { font-weight: 600; }
+.u2code-bab-status__message { grid-area: 1 / 2; font-size: .9em; opacity: .85; min-height: 1.4em; text-align: end; }
+.u2code-bab-progress, .u2code-bab-slots { grid-column: 1 / -1; }
+.u2code-bab-progress { height: 8px; border-radius: 4px; background: rgba(0, 0, 0, .08); overflow: hidden; margin: .5em 0 0; }
+.u2code-bab-progress__bar { display: block; height: 100%; border-radius: 4px; background: var(--u2code-bab-accent-color); transition: width .2s ease; }
+.u2code-bab-slots { display: flex; flex-wrap: wrap; gap: 4px; margin: .5em 0 0; }
+.u2code-bab-slot { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--u2code-bab-accent-color); opacity: .45; }
+.u2code-bab-slot.is-filled { background: var(--u2code-bab-accent-color); opacity: 1; }
+
+/* Grid of cards. */
+.u2code-bab-items--grid {
+	list-style: none;
+	margin: 0 0 1em;
+	padding: 0;
+	display: grid;
+	/* At most the chosen number of columns, and never cards narrower than a stepper: narrow product columns
+	   (Storefront's summary is about 40% wide) get fewer, wider cards. */
+	grid-template-columns: repeat(auto-fill, minmax(max(var(--u2code-bab-card-min, 8.5rem), calc((100% - (var(--u2code-bab-columns, 4) - 1) * var(--u2code-bab-gap)) / var(--u2code-bab-columns, 4))), 1fr));
+	gap: var(--u2code-bab-gap);
+}
+.u2code-bab-items--grid > li { margin: 0; }
+.u2code-bab-group { grid-column: 1 / -1; }
+.u2code-bab-group__title { font-size: 1em; margin: .5em 0 0; }
+.u2code-bab-group__count { font-weight: normal; opacity: .8; }
+.u2code-bab-group.is-done .u2code-bab-group__count::after { content: "\2713"; margin-inline-start: .35em; }
+/* Groups filled in order: items of a group whose turn has not come yet. */
+.u2code-bab-item.is-waiting, .u2code-bab-group.is-waiting .u2code-bab-group__title { opacity: .5; }
+.u2code-bab-card { display: flex; flex-direction: column; gap: .6em; border: 1px solid var(--u2code-bab-line); border-radius: 10px; padding: .65em; min-width: 0; transition: border-color .15s ease, box-shadow .15s ease; }
+.u2code-bab-card:not(.is-unavailable):hover { border-color: rgba(0, 0, 0, .3); }
+.u2code-bab-card.is-chosen, .u2code-bab-card.is-chosen:hover { border-color: var(--u2code-bab-accent-color); box-shadow: 0 0 0 1px var(--u2code-bab-accent-color); }
+.u2code-bab-card__image { position: relative; }
+.u2code-bab-card__image img { display: block; width: 100%; height: auto; aspect-ratio: var(--u2code-bab-image-ratio, 1 / 1); object-fit: cover; border-radius: 6px; margin: 0; }
+.u2code-bab-item__count:empty { display: none; }
+.u2code-bab-item__count { box-sizing: border-box; position: absolute; inset-block-start: .4em; inset-inline-end: .4em; min-width: 1.8em; height: 1.8em; padding: 0 .4em; border-radius: .9em; background: var(--u2code-bab-accent, #111); color: #fff; font-size: .85em; font-weight: 600; line-height: 1.8em; text-align: center; }
+/* Prices line up along a row of cards, however many lines the names take. */
+.u2code-bab-card__body { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.u2code-bab-card__body > * { margin: 0 0 .25em; }
+.u2code-bab-card__name { font-size: .95em; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
+.u2code-bab-card__description { font-size: .85em; opacity: .85; }
+/* Themes size p.price for the product's own price (Storefront: 1.41em with wide margins); a card's price is small print. */
+form.u2code-bab-form li.u2code-bab-card p.u2code-bab-card__price.price { margin: auto 0 .25em; padding: 0; font-size: .95em; line-height: 1.4; }
+.u2code-bab-card .stock, .u2code-bab-required { font-size: .85em; opacity: .8; }
+.u2code-bab-card.is-unavailable, .u2code-bab-row.is-unavailable { opacity: .55; }
+
+/* List: a table in the store's default look (collapsed borders, start-aligned headers, no column lines). */
+.u2code-bab-table { width: 100%; border-collapse: collapse; border: 0; margin: 0 0 1em; }
+.u2code-bab-table th { text-align: start; font-weight: 600; border: 0; border-bottom: 1px solid var(--u2code-bab-line); padding: .5em .5em .5em 0; background: transparent; }
+.u2code-bab-table td { border: 0; border-bottom: 1px solid rgba(0, 0, 0, .06); padding: .6em .5em .6em 0; vertical-align: middle; background: transparent; }
+.u2code-bab-table .u2code-bab-group th { padding-top: 1em; }
+.u2code-bab-table__image { width: 64px; }
+.u2code-bab-table__image img { width: 56px; height: auto; aspect-ratio: var(--u2code-bab-image-ratio, 1 / 1); object-fit: cover; display: block; border-radius: 4px; }
+.u2code-bab-table__qty { width: 1%; white-space: nowrap; }
+.u2code-bab-row__name { font-weight: 600; }
+.u2code-bab-table .u2code-bab-required, .u2code-bab-table .stock { display: block; margin: .2em 0 0; }
+.u2code-bab-row__description { font-size: .85em; opacity: .85; }
+
+/* Quantity: a number input that works alone; the script adds the buttons. */
+.u2code-bab-quantity { display: inline-flex; align-items: stretch; gap: 0; max-width: 100%; }
+.u2code-bab-quantity input.u2code-bab-qty { width: 4.5em; min-height: 44px; text-align: center; margin: 0; }
+.u2code-bab-form--js .u2code-bab-quantity input.u2code-bab-qty { box-sizing: border-box; width: 3em; min-width: 0; padding-inline: .25em; border-radius: 0; -moz-appearance: textfield; }
+.u2code-bab-quantity .u2code-bab-step { box-sizing: border-box; flex: 0 0 auto; }
+.u2code-bab-form--js .u2code-bab-quantity input.u2code-bab-qty::-webkit-outer-spin-button,
+.u2code-bab-form--js .u2code-bab-quantity input.u2code-bab-qty::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.u2code-bab-step { min-width: 44px; min-height: 44px; padding: 0 .6em; margin: 0; border: 1px solid var(--u2code-bab-line); background: var(--u2code-bab-soft); color: inherit; font-size: 1.1em; line-height: 1; cursor: pointer; border-radius: 0; }
+.u2code-bab-step--minus { border-start-start-radius: 4px; border-end-start-radius: 4px; }
+.u2code-bab-step--plus { border-start-end-radius: 4px; border-end-end-radius: 4px; }
+.u2code-bab-step.is-disabled { opacity: .4; cursor: not-allowed; }
+.u2code-bab-step:focus-visible { outline: 2px solid var(--u2code-bab-accent-color); outline-offset: -2px; }
+/* With the script on, minus, number and plus read as one control: a single outline, no borders inside. */
+.u2code-bab-form--js .u2code-bab-quantity { box-sizing: border-box; border: 1px solid var(--u2code-bab-line); border-radius: 8px; overflow: hidden; }
+form.u2code-bab-form--js .u2code-bab-quantity .u2code-bab-step { border: 0; background: transparent; box-shadow: none; }
+form.u2code-bab-form--js .u2code-bab-quantity .u2code-bab-step:not(.is-disabled):hover { background: rgba(0, 0, 0, .06); color: inherit; }
+form.u2code-bab-form--js .u2code-bab-quantity input.u2code-bab-qty { border: 0; background: transparent; box-shadow: none; color: inherit; font-weight: 600; }
+form.u2code-bab-form--js .u2code-bab-quantity input.u2code-bab-qty:focus { outline: 2px solid var(--u2code-bab-accent-color); outline-offset: -2px; }
+.u2code-bab-card .u2code-bab-quantity { width: 100%; }
+.u2code-bab-card .u2code-bab-quantity input.u2code-bab-qty { flex: 1; min-width: 2.5em; }
+
+/* Tap to add: one "Add" button until the item is chosen, then minus, count and plus. */
+.u2code-bab-form--tap.u2code-bab-form--js .u2code-bab-card:not(.is-chosen) .u2code-bab-step--minus,
+.u2code-bab-form--tap.u2code-bab-form--js .u2code-bab-card:not(.is-chosen) input.u2code-bab-qty { display: none; }
+.u2code-bab-form--tap.u2code-bab-form--js .u2code-bab-card:not(.is-chosen) .u2code-bab-step--plus { flex: 1; border-radius: 0; background: var(--u2code-bab-button, var(--u2code-bab-soft)); }
+.u2code-bab-form--tap .u2code-bab-card.is-chosen .u2code-bab-step__label { font-size: 0; }
+.u2code-bab-form--tap .u2code-bab-card.is-chosen .u2code-bab-step__label::after { content: "+"; font-size: 1.1rem; }
+
+/* Tools, summary and the add button. */
+.u2code-bab-tools { display: flex; gap: 1em; align-items: center; flex-wrap: wrap; margin: 0 0 1em; }
+.u2code-bab-reset { background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; color: inherit; font-size: .9em; }
+.u2code-bab-summary { margin: 0 0 .75em; }
+.u2code-bab-total { margin: 0; font-weight: 600; }
+.u2code-bab-total__amount { font-size: 1.2em; }
+/* Phones only (below). As specific as this because WooCommerce's stylesheet shows every button.button in classic themes. */
+form.u2code-bab-form .u2code-bab-summary .u2code-bab-summary__add { display: none; }
+.u2code-bab-summary__count { display: none; margin: 0; font-weight: 600; }
+.u2code-bab-actions { display: flex; gap: .75em; align-items: center; flex-wrap: wrap; }
+.u2code-bab-actions .quantity { margin: 0; }
+.u2code-bab-actions .single_add_to_cart_button { flex: 1 1 12em; text-align: center; }
+.u2code-bab-wide .u2code-bab-actions .single_add_to_cart_button { max-width: 28em; }
+.u2code-bab-form .single_add_to_cart_button[aria-disabled="true"] { opacity: .5; cursor: not-allowed; }
+.u2code-bab-form[style*="--u2code-bab-button"] .single_add_to_cart_button,
+.u2code-bab-form[style*="--u2code-bab-button"] .u2code-bab-summary__add { background-color: var(--u2code-bab-button); border-color: var(--u2code-bab-button); }
+
+@media (max-width: 600px) {
+	.u2code-bab-items--grid { --u2code-bab-gap: .6rem; --u2code-bab-card-min: 0px; grid-template-columns: repeat(var(--u2code-bab-columns-phone, 2), minmax(0, 1fr)); }
+	.u2code-bab-card .u2code-bab-step { padding: 0; }
+	.u2code-bab-table__image { width: 48px; }
+	.u2code-bab-table__image img { width: 40px; }
+	.u2code-bab-summary--sticky {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: .75em;
+		padding: .6em .75em;
+		margin: 0 -.75em .75em;
+		background: var(--wp--preset--color--base, #fff);
+		box-shadow: 0 -2px 8px rgba(0, 0, 0, .12);
+	}
+	form.u2code-bab-form--js .u2code-bab-summary--sticky .u2code-bab-summary__add { display: inline-block; margin: 0 0 0 auto; }
+	.u2code-bab-summary--sticky .u2code-bab-summary__count { display: block; }
+	.u2code-bab-summary--sticky .u2code-bab-total { font-weight: 400; }
+	.u2code-bab-summary--sticky .u2code-bab-total__amount { font-size: 1em; }
+	.u2code-bab-summary--sticky:not(.is-valid) .u2code-bab-summary__add { opacity: .5; }
+	/* The builder script pins the summary while the items scroll by, above any bar the theme fixes to the bottom. */
+	.u2code-bab-summary--sticky.is-floating { position: fixed; inset-inline: 0; inset-block-end: var(--u2code-bab-float-bottom, 0); margin: 0; z-index: 9990; }
+}
+
+/* Cart, checkout and account: items sit indented under their box (3em clears any theme's own cell padding). */
+tr.u2code-bab-cart-item td.product-name,
+tr.u2code-bab-order-item td.product-name,
+tr.u2code-bab-order-item td.woocommerce-table__product-name { padding-inline-start: 3em; }
+.woocommerce-mini-cart-item.u2code-bab-cart-item { padding-inline-start: 1.5em; }
+.u2code-bab-cart-item td.product-thumbnail img { width: 40px; }
+.u2code-bab-included { opacity: .75; font-size: .9em; }
+
+/* Cart, Checkout and Mini-Cart blocks. */
+.wc-block-cart-items__row.u2code-bab-cart-item .wc-block-cart-item__product,
+.wc-block-components-order-summary-item.u2code-bab-cart-item .wc-block-components-order-summary-item__description { padding-inline-start: 2em; }
+.wc-block-cart-items__row.u2code-bab-cart-item .wc-block-cart-item__product { padding-inline-start: 1em; }
+.wc-block-cart-items__row.u2code-bab-cart-item .wc-block-cart-item__image { text-align: end; }
+.wc-block-cart-items__row.u2code-bab-cart-item .wc-block-cart-item__image img { max-width: 48px; }
+/* Items in a fixed-price box: their 0.00 price is hidden and the store's label (or nothing) shows over its place,
+   as in the classic cart. A visible pseudo-element still shows inside a hidden element. */
+.u2code-bab-price-hidden .wc-block-cart-item__prices { visibility: hidden; }
+table.wc-block-cart-items .wc-block-cart-items__row.u2code-bab-price-hidden .wc-block-cart-item__prices { display: none; }
+.u2code-bab-price-hidden .wc-block-cart-item__total-price-and-sale-badge-wrapper,
+.u2code-bab-price-hidden .wc-block-components-order-summary-item__total-price { visibility: hidden; }
+.u2code-bab-price-hidden .wc-block-cart-item__total-price-and-sale-badge-wrapper,
+.u2code-bab-price-hidden .wc-block-components-order-summary-item__total-price { position: relative; }
+.u2code-bab-price-hidden .wc-block-cart-item__total-price-and-sale-badge-wrapper::after,
+.u2code-bab-price-hidden .wc-block-components-order-summary-item__total-price::after { content: var(--u2code-bab-included, ""); position: absolute; top: 0; inset-inline-end: 0; visibility: visible; white-space: nowrap; opacity: .75; font-size: .9em; }
+/* The order summary nests the cart's price wrapper inside its own: one label. */
+.u2code-bab-price-hidden .wc-block-components-order-summary-item__total-price .wc-block-cart-item__total-price-and-sale-badge-wrapper::after { content: none; }

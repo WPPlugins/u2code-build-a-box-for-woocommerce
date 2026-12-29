@@ -1,0 +1,79 @@
+/* U2Code Build a Box: admin styles. Loaded only on the plugin's own screens. */
+.u2code-bab-switch { position: relative; display: inline-block; width: 36px; height: 20px; vertical-align: middle; }
+.u2code-bab-switch input { position: absolute; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; z-index: 1; }
+.u2code-bab-switch__track { position: absolute; inset: 0; border-radius: 10px; background: #c3c4c7; transition: background-color .15s; }
+.u2code-bab-switch__track::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: transform .15s; }
+.u2code-bab-switch input:checked + .u2code-bab-switch__track { background: #2271b1; }
+.u2code-bab-switch input:checked + .u2code-bab-switch__track::after { transform: translateX(16px); }
+.u2code-bab-switch input:focus-visible + .u2code-bab-switch__track { outline: 2px solid #2271b1; outline-offset: 2px; }
+.u2code-bab-badge { display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 3px; background: #f0f0f1; color: #3c434a; font-size: 11px; font-weight: 600; vertical-align: middle; }
+/* Items of a box: a light list with a drag grip, compact limits and an icon to remove. */
+.u2code-bab-panel .u2code-bab-items { width: calc(100% - 174px); max-width: 760px; margin: 4px 12px 8px 162px; border: 1px solid #dcdcde; border-radius: 4px; border-collapse: separate; border-spacing: 0; background: #fff; overflow: hidden; }
+.u2code-bab-panel .u2code-bab-items th { padding: 8px 10px; background: #f6f7f7; border-bottom: 1px solid #dcdcde; color: #50575e; font-size: 12px; font-weight: 600; line-height: 1.4; text-align: start; }
+.u2code-bab-panel .u2code-bab-items td { padding: 8px 10px; border-bottom: 1px solid #f0f0f1; vertical-align: middle; line-height: 1.4; }
+.u2code-bab-panel .u2code-bab-items tbody tr:last-child td { border-bottom: 0; }
+.u2code-bab-panel .u2code-bab-items tbody tr.u2code-bab-item:hover td { background: #f6f7f7; }
+.u2code-bab-panel .u2code-bab-items .u2code-bab-items__handle { width: 14px; padding-inline-end: 0; cursor: grab; }
+.u2code-bab-panel .u2code-bab-items .u2code-bab-items__number { width: 96px; }
+.u2code-bab-panel .u2code-bab-items .u2code-bab-items__actions { width: 32px; padding-inline-start: 0; text-align: end; }
+.u2code-bab-panel .u2code-bab-items__title { display: block; color: #1d2327; font-weight: 500; }
+.u2code-bab-panel .u2code-bab-items__meta { display: block; margin-top: 1px; color: #646970; font-size: 12px; }
+.u2code-bab-panel .u2code-bab-items__meta .u2code-bab-badge { margin-left: 4px; padding: 0 5px; font-size: 10px; line-height: 16px; }
+.u2code-bab-panel .u2code-bab-items .u2code-bab-items__number input { width: 80px; min-height: 30px; margin: 0; padding: 0 8px; line-height: 28px; }
+.u2code-bab-panel .u2code-bab-items .u2code-bab-items__number input::placeholder { color: #8c8f94; }
+.u2code-bab-panel .u2code-bab-items__empty td { padding: 16px 12px; color: #646970; text-align: center; }
+.u2code-bab-panel .u2code-bab-items .ui-sortable-helper { display: table; background: #fff; box-shadow: 0 4px 12px rgba(0, 0, 0, .12); }
+.u2code-bab-panel .u2code-bab-items .ui-sortable-helper td { border-bottom: 0; }
+.u2code-bab-panel .u2code-bab-items .ui-sortable-placeholder td { background: #f0f6fc; }
+.u2code-bab-grip { display: block; width: 8px; height: 14px; margin: 0 auto; background-image: radial-gradient(circle, #8c8f94 1.4px, transparent 1.6px); background-size: 4px 4.67px; opacity: .8; }
+.u2code-bab-items__handle:hover .u2code-bab-grip { opacity: 1; }
+.u2code-bab-icon-button { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; margin: 0; padding: 0; border: 0; border-radius: 4px; background: none; color: #8c8f94; cursor: pointer; }
+.u2code-bab-icon-button .dashicons { width: 18px; height: 18px; font-size: 18px; }
+.u2code-bab-icon-button:hover { background: #fcf0f1; color: #b32d2e; }
+.u2code-bab-icon-button:focus-visible { outline: 2px solid #2271b1; outline-offset: 1px; color: #b32d2e; }
+/* WooCommerce sets panel descriptions to display inline, so a wrapped hint fell back to the panel's left edge. */
+#woocommerce-product-data .u2code-bab-panel p.u2code-bab-items-hint { display: block; max-width: 760px; margin: 0 12px 12px 162px; padding: 0; line-height: 1.5; }
+/* One size for every field of a box panel: plain inputs, selects and WooCommerce's search boxes. */
+#woocommerce-product-data .u2code-bab-panel .form-field input[type=number],
+#woocommerce-product-data .u2code-bab-panel .form-field input[type=text],
+#woocommerce-product-data .u2code-bab-panel .form-field select,
+#woocommerce-product-data .u2code-bab-panel .form-field .select2-container { width: 50% !important; max-width: 440px; box-sizing: border-box; }
+#woocommerce-product-data .u2code-bab-panel .form-field input[type=number],
+#woocommerce-product-data .u2code-bab-panel .form-field input[type=text],
+#woocommerce-product-data .u2code-bab-panel .form-field select { font-size: 14px; }
+#woocommerce-product-data .u2code-bab-panel .select2-container .select2-selection { min-height: 40px; font-size: 14px; }
+#woocommerce-product-data .u2code-bab-panel .select2-container .select2-selection--single .select2-selection__rendered { padding-left: 12px; line-height: 38px; }
+#woocommerce-product-data .u2code-bab-panel .select2-container .select2-selection--multiple { box-sizing: border-box; min-height: 40px; padding: 0; }
+#woocommerce-product-data .u2code-bab-panel .select2-container .select2-selection--multiple .select2-selection__rendered { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; box-sizing: border-box; min-height: 38px; margin: 0; padding: 4px 8px; }
+#woocommerce-product-data .u2code-bab-panel .select2-container .select2-selection--multiple .select2-selection__choice { margin: 0; }
+#woocommerce-product-data .u2code-bab-panel .select2-container .select2-search--inline { margin: 0; }
+#woocommerce-product-data .u2code-bab-panel .select2-container .select2-search--inline .select2-search__field { height: 28px; min-height: 0; margin: 0; padding: 0 0 0 4px; border: 0; font-size: 14px; line-height: 28px; }
+/* After the chosen items, the search field shares the last row when there is room, instead of adding an empty row. */
+#woocommerce-product-data .u2code-bab-panel .select2-container .select2-search--inline { flex: 1 1 48px; min-width: 48px; }
+#woocommerce-product-data .u2code-bab-panel .select2-container .select2-search--inline .select2-search__field { width: 100% !important; }
+/* With nothing chosen yet, the search field takes the whole box, so its placeholder is not cut. */
+#woocommerce-product-data .u2code-bab-panel .select2-container .select2-search--inline:first-child,
+#woocommerce-product-data .u2code-bab-panel .select2-container .select2-search--inline:first-child .select2-search__field { width: 100% !important; }
+/* WooCommerce centres field labels on 40px inputs with a 40px line height, which spread a two-line label 40px apart. */
+.wc-wp-version-gte-70 #woocommerce-product-data .u2code-bab-panel .form-field:not(:has(input[type=checkbox], input[type=radio])) > label { padding-top: 11px; line-height: 18px; }
+/* A checkbox field's description wraps beside the checkbox, not under it. */
+#woocommerce-product-data .u2code-bab-panel p.form-field input.checkbox { float: left; margin: 4px 8px 0 0 !important; }
+#woocommerce-product-data .u2code-bab-panel p.form-field input.checkbox + .description { display: block; overflow: hidden; margin: 0; padding: 0; line-height: 24px; }
+/* WooCommerce gives radio lists half the panel, so long options wrapped with room to spare: use the room, and indent a wrapped line past the radio. */
+#woocommerce-product-data .u2code-bab-panel .options_group fieldset ul.wc-radios { width: auto; max-width: 100%; }
+#woocommerce-product-data .u2code-bab-panel .options_group fieldset ul.wc-radios li label { display: inline-flex; align-items: flex-start; gap: 6px; float: none; width: auto; margin: 0; }
+#woocommerce-product-data .u2code-bab-panel .options_group fieldset ul.wc-radios li input { flex: none; margin: 4px 0 0; }
+.u2code-bab-panel .u2code-bab-teasers .u2code-bab-teaser__title { font-weight: 600; }
+@media (max-width: 782px) {
+	.u2code-bab-panel .u2code-bab-items, #woocommerce-product-data .u2code-bab-panel p.u2code-bab-items-hint { margin-left: 12px; }
+	.u2code-bab-panel .u2code-bab-items { width: calc(100% - 24px); }
+	.u2code-bab-panel .u2code-bab-items .u2code-bab-items__number { width: 92px; padding-inline: 6px; }
+	.u2code-bab-panel .u2code-bab-items .u2code-bab-items__number input { width: 86px; padding: 0 6px; }
+	/* WordPress enlarges radios on small screens; WooCommerce resets their width only, which made them oval. */
+	#woocommerce-product-data .u2code-bab-panel .options_group fieldset ul.wc-radios li input { width: 1.5625rem; height: 1.5625rem; margin-top: 0; }
+	#woocommerce-product-data .u2code-bab-panel .options_group fieldset ul.wc-radios li label { align-items: center; }
+	#woocommerce-product-data .u2code-bab-panel p.form-field input.checkbox { margin-top: 0 !important; }
+	#woocommerce-product-data .u2code-bab-panel p.form-field input.checkbox + .description { line-height: 1.5; padding-top: 2px; }
+}
+#woocommerce-product-data ul.wc-tabs li.u2code_bab_contents_options a::before { content: "\f480"; }
+#woocommerce-product-data ul.wc-tabs li.u2code_bab_rules_options a::before { content: "\f107"; }

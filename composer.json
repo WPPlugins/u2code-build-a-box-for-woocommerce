@@ -1,0 +1,61 @@
+{
+	"name": "u2code/u2code-build-a-box-for-woocommerce",
+	"description": "Let shoppers build their own box from a set of products, sold as one WooCommerce product.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"authors": [
+		{
+			"name": "U2Code",
+			"homepage": "https://u2code.com/"
+		}
+	],
+	"require": {
+		"php": ">=7.4",
+		"freemius/wordpress-sdk": "^2.13"
+	},
+	"require-dev": {
+		"brain/monkey": "^2.7",
+		"mockery/mockery": "^1.6",
+		"pestphp/pest": "^4.0",
+		"phpcompatibility/phpcompatibility-wp": "^2.1",
+		"woocommerce/woocommerce-sniffs": "^1.0 || ^2.0",
+		"wp-coding-standards/wpcs": "^3.1"
+	},
+	"autoload": {
+		"psr-4": {
+			"U2Code\\BuildABox\\": "src/"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"U2Code\\BuildABox\\Tests\\": "tests/",
+			"U2Code\\BuildABox\\Tools\\": "tools/"
+		}
+	},
+	"scripts": {
+		"test": "pest",
+		"check": "phpcs --standard=phpcs.xml -s",
+		"fix": "phpcbf --standard=phpcs.xml",
+		"build": "php PluginBuilder.php --target=all",
+		"build:release": "php PluginBuilder.php --target=all --release",
+		"check-release": "php bin/check-release.php",
+		"i18n:pot": "sh bin/i18n.sh pot",
+		"i18n:json": "sh bin/i18n.sh json"
+	},
+	"scripts-descriptions": {
+		"test": "Pest unit tests (no WordPress install needed).",
+		"check": "PHP_CodeSniffer: WordPress-Core/Extra, WooCommerce-Core, PHPCompatibility (PHP 7.4+), prefixes and text domain.",
+		"build": "Dev build of both zips from the working tree into dist/ (never shipped).",
+		"build:release": "Release build from a git tag on a clean tree into ../../../releases/ plus a backup copy.",
+		"check-release": "Build, then run every release assertion, Plugin Check and the fresh-site activation probe."
+	},
+	"config": {
+		"sort-packages": true,
+		"optimize-autoloader": true,
+		"platform-check": false,
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true,
+			"pestphp/pest-plugin": true
+		}
+	}
+}

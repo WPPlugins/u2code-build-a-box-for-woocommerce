@@ -1,0 +1,33 @@
+<wpml-config>
+	<custom-fields>
+		<custom-field action="copy">_u2code_bab_size_min</custom-field>
+		<custom-field action="copy">_u2code_bab_size_max</custom-field>
+		<custom-field action="copy">_u2code_bab_source</custom-field>
+		<custom-field action="copy">_u2code_bab_items</custom-field>
+		<custom-field action="copy">_u2code_bab_terms</custom-field>
+		<custom-field action="copy">_u2code_bab_left_out</custom-field>
+		<custom-field action="copy">_u2code_bab_term_item_max</custom-field>
+		<custom-field action="copy">_u2code_bab_pricing_mode</custom-field>
+		<custom-field action="copy">_u2code_bab_discount_type</custom-field>
+		<custom-field action="copy">_u2code_bab_discount_value</custom-field>
+		<custom-field action="copy">_u2code_bab_base_fee</custom-field>
+		<custom-field action="copy">_u2code_bab_packing_mode</custom-field>
+		<custom-field action="copy">_u2code_bab_weight_mode</custom-field>
+		<custom-field action="copy">_u2code_bab_layout</custom-field>
+		<custom-field action="copy">_u2code_bab_columns</custom-field>
+		<custom-field action="copy">_u2code_bab_sort</custom-field>
+		<custom-field action="copy">_u2code_bab_gift_note</custom-field>
+		<custom-field action="copy">_u2code_bab_price_max</custom-field>
+		<custom-field action="copy">_u2code_bab_fillable</custom-field>
+		<custom-field action="copy">_u2code_bab_box_only</custom-field>
+		<custom-field action="copy">_u2code_bab_sections</custom-field>
+		<custom-field action="copy">_u2code_bab_sizes</custom-field>
+	</custom-fields>
+	<admin-texts>
+		<key name="u2code_bab_child_price_label" />
+		<key name="u2code_bab_layout_label_selected" />
+		<key name="u2code_bab_layout_label_remaining" />
+		<key name="u2code_bab_layout_label_full" />
+		<key name="u2code_bab_layout_label_add" />
+	</admin-texts>
+</wpml-config>

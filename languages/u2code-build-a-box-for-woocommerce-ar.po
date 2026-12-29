@@ -1,0 +1,1811 @@
+# Copyright (C) 2026 U2Code
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: U2Code Build a Box for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/u2code-build-a-box-for-woocommerce\n"
+"POT-Creation-Date: 2026-12-18T17:02:23+00:00\n"
+"PO-Revision-Date: 2026-12-18T17:02:23+00:00\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+"X-Domain: u2code-build-a-box-for-woocommerce\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: u2code-build-a-box-for-woocommerce.php
+msgid "U2Code Build a Box for WooCommerce"
+msgstr "U2Code Build a Box لـ WooCommerce"
+
+#. Description of the plugin
+#: u2code-build-a-box-for-woocommerce.php
+msgid ""
+"Let shoppers build their own box from a set of products: any 6 beers, 12 "
+"cookies or a gift set, sold as one product."
+msgstr ""
+"اسمح للمتسوقين بتكوين صندوقهم الخاص من مجموعة من المنتجات: أي 6 زجاجات بيرة "
+"أو 12 قطعة بسكويت أو مجموعة هدايا، تُباع كمنتج واحد."
+
+#. Author of the plugin
+#: u2code-build-a-box-for-woocommerce.php
+msgid "U2Code"
+msgstr "U2Code"
+
+#. Author URI of the plugin
+#: u2code-build-a-box-for-woocommerce.php
+msgid "https://u2code.com/"
+msgstr "https://u2code.com/"
+
+#: src/Modules/ModuleCatalogue.php:24
+msgid "Several box sizes"
+msgstr "عدة أحجام للصندوق"
+
+#: src/Modules/ModuleCatalogue.php:25
+msgid ""
+"Offer 6, 12 or 24 items in one product, each size with its own price, plus a"
+" minimum box value and items that cost extra."
+msgstr ""
+"اعرض 6 أو 12 أو 24 قطعة في منتج واحد، لكل حجم سعره الخاص، مع حد أدنى لقيمة "
+"الصندوق ومنتجات بتكلفة إضافية."
+
+#. translators: %d: number of items
+#: src/Frontend/AddToCartRenderer.php:501
+#, php-format
+msgid "Choose %d item."
+msgid_plural "Choose %d items."
+msgstr[0] "اختر %d منتج."
+msgstr[1] "اختر منتجًا واحدًا."
+msgstr[2] "اختر منتجين."
+msgstr[3] "اختر %d منتجات."
+msgstr[4] "اختر %d منتجًا."
+msgstr[5] "اختر %d منتج."
+
+#. translators: %s: lowest box price
+#: src/Product/BoxProduct.php:389
+#, php-format
+msgid "From %s"
+msgstr "ابتداءً من %s"
+
+#: src/Modules/ModuleCatalogue.php:20
+msgid "Sections and quotas"
+msgstr "الأقسام والحصص"
+
+#: src/Modules/ModuleCatalogue.php:21
+msgid ""
+"Split a box into sections, each with its own items and limits, such as 3 "
+"ales and 3 stouts, and let shoppers fill it step by step."
+msgstr ""
+"قسّم الصندوق إلى أقسام، لكل منها منتجاته وحدوده، مثل 3 أنواع إيل و3 أنواع "
+"ستاوت، ودع المتسوقين يملؤونه خطوة بخطوة."
+
+#. translators: %s: product name
+#: src/Admin/ProductPanels.php:262
+#: views/admin/product/contents.php:82
+msgid "Remove"
+msgstr "إزالة"
+
+#: views/admin/product/contents.php:23
+msgid "Items come from"
+msgstr "مصدر المنتجات"
+
+#: views/admin/product/contents.php:26
+msgid "Products I choose"
+msgstr "منتجات أختارها"
+
+#: views/admin/product/contents.php:38
+msgid "Search for a product or variation"
+msgstr "ابحث عن منتج أو تنويعة"
+
+#: views/admin/product/contents.php:41
+msgid ""
+"A variable product adds all its variations. To offer only some, add the "
+"variations themselves."
+msgstr "يضيف المنتج المتغير كل تنويعاته. لعرض بعضها فقط، أضف التنويعات نفسها."
+
+#: views/admin/product/contents.php:93
+msgid "Categories"
+msgstr "التصنيفات"
+
+#: views/admin/product/contents.php:95
+msgid "Search for a category"
+msgstr "ابحث عن تصنيف"
+
+#: views/admin/product/contents.php:102
+msgid "Tags"
+msgstr "الوسوم"
+
+#: views/admin/product/contents.php:104
+msgid "Search for a tag"
+msgstr "ابحث عن وسم"
+
+#: views/admin/product/contents.php:49
+msgid "Minimum"
+msgstr "الحد الأدنى"
+
+#: views/admin/product/contents.php:50
+msgid "Maximum"
+msgstr "الحد الأقصى"
+
+#. translators: %s: product name
+#: src/Admin/ProductPanels.php:270
+#: views/admin/product/contents.php:78 views/admin/product/contents.php:127
+#: views/admin/product/rules.php:50
+msgid "No limit"
+msgstr "بلا حد"
+
+#: views/admin/product/rules.php:66
+#: views/frontend/box/layout-list.php:27
+msgid "Price"
+msgstr "السعر"
+
+#: views/admin/product/rules.php:84
+msgid "Percentage off each item"
+msgstr "نسبة الخصم على كل منتج"
+
+#: assets/build/admin/customizer.js:1
+msgid "Items"
+msgstr "المنتجات"
+
+#: views/admin/product/contents.php:51
+msgid "Actions"
+msgstr "الإجراءات"
+
+#: views/admin/product/contents.php:48
+#: views/frontend/box/layout-list.php:25
+msgid "Item"
+msgstr "المنتج"
+
+#: views/admin/product/rules.php:24
+msgid "Box size"
+msgstr "حجم الصندوق"
+
+#. translators: 1: modules that are on, 2: all modules
+#: src/Admin/Admin.php:91
+#, php-format
+msgid "%1$d of %2$d on"
+msgstr "المفعّلة: %1$d من %2$d"
+
+#: src/Admin/Admin.php:107
+#: src/Settings/CustomOptions/IntegrationOption.php:177
+#: views/admin/getting-started.php:76 views/admin/getting-started.php:161
+#: views/admin/getting-started.php:198
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: src/Admin/Admin.php:108 src/Admin/GettingStarted.php:59
+#: views/admin/settings/header.php:29 views/admin/settings/welcome.php:46
+msgid "Getting started"
+msgstr "البدء"
+
+#: src/Admin/Admin.php:130
+msgid "U2Code Build a Box is active."
+msgstr "تم تنشيط U2Code Build a Box."
+
+#: src/Admin/Admin.php:132
+msgid "Create your first box"
+msgstr "أنشئ صندوقك الأول"
+
+#: src/Admin/Customizer/Customizer.php:184
+msgid "Loading the customizer…"
+msgstr "جارٍ تحميل محرر التخطيط…"
+
+#: src/Admin/GettingStarted.php:58
+msgid "Build a Box: Getting started"
+msgstr "Build a Box: البدء"
+
+#: src/Admin/GettingStarted.php:105 src/Admin/GettingStarted.php:107
+msgid "Create a box"
+msgstr "أنشئ صندوقًا"
+
+#: src/Admin/GettingStarted.php:106
+msgid ""
+"Add a product of the Box type, pick the items shoppers choose from, and set "
+"how many go in the box and how it is priced."
+msgstr ""
+"أضف منتجًا من نوع «صندوق»، واختر المنتجات التي يختار منها المتسوقون، وحدد "
+"عدد ما يدخل في الصندوق وطريقة تسعيره."
+
+#: src/Admin/GettingStarted.php:107
+msgid "Edit your box"
+msgstr "عدّل صندوقك"
+
+#: src/Admin/GettingStarted.php:113
+msgid "Choose how the builder looks"
+msgstr "اختر مظهر منشئ الصندوق"
+
+#: src/Admin/GettingStarted.php:114
+msgid ""
+"Grid or list, columns, the item controls, colours and texts, in a live "
+"preview of a product page. It applies to every box."
+msgstr ""
+"شبكة أو قائمة، والأعمدة، وأدوات التحكم بالمنتجات، والألوان والنصوص، مع "
+"معاينة مباشرة لصفحة منتج. يُطبَّق على كل الصناديق."
+
+#: src/Admin/GettingStarted.php:115
+msgid "Open the layout"
+msgstr "افتح التخطيط"
+
+#: src/Admin/GettingStarted.php:121
+msgid "See it in your store"
+msgstr "شاهده في متجرك"
+
+#: src/Admin/GettingStarted.php:122
+msgid ""
+"The builder shows on the box's product page: shoppers fill the box, follow "
+"the count and the total, and add it to the cart in one go."
+msgstr ""
+"يظهر المنشئ في صفحة منتج الصندوق: يملأ المتسوقون الصندوق، ويتابعون العدد "
+"والمجموع، ويضيفونه إلى السلة دفعة واحدة."
+
+#: src/Admin/GettingStarted.php:123
+msgid "View your box"
+msgstr "اعرض صندوقك"
+
+#: src/Admin/GettingStarted.php:126
+msgid "Available once a box is published."
+msgstr "متاح بعد نشر صندوق."
+
+#: src/Admin/GettingStarted.php:130
+msgid "Place a test order"
+msgstr "قدّم طلبًا تجريبيًا"
+
+#: src/Admin/GettingStarted.php:131
+msgid ""
+"Fill a box and check out, to see the box and its items in the order, the "
+"e-mails and the stock."
+msgstr ""
+"املأ صندوقًا وأتمم الطلب، لترى الصندوق ومنتجاته في الطلب ورسائل البريد "
+"الإلكتروني والمخزون."
+
+#: src/Admin/GettingStarted.php:132
+msgid "Visit the shop"
+msgstr "زيارة المتجر"
+
+#: src/Admin/GettingStarted.php:169 src/Admin/GettingStarted.php:188
+#: src/Settings/SettingsHeader.php:74
+msgid "You are not allowed to do this."
+msgstr "غير مسموح لك بالقيام بذلك."
+
+#: src/Admin/GettingStarted.php:298
+msgid "Put a box on any page"
+msgstr "ضع صندوقًا في أي صفحة"
+
+#. translators: %s: shortcode
+#: src/Admin/GettingStarted.php:300
+#, php-format
+msgid "The shortcode %s shows a box builder in a post or a page."
+msgstr "يعرض الرمز القصير %s منشئ صندوق في مقالة أو صفحة."
+
+#: src/Admin/GettingStarted.php:304
+msgid "Change a box from the cart"
+msgstr "تغيير صندوق من السلة"
+
+#: src/Admin/GettingStarted.php:305
+msgid ""
+"Shoppers open a box from the cart, change its items and put it back in place"
+" of the old one."
+msgstr ""
+"يفتح المتسوقون الصندوق من السلة، ويغيرون منتجاته ويعيدونه مكان الصندوق "
+"القديم."
+
+#: src/Admin/GettingStarted.php:309
+msgid "Gift notes"
+msgstr "رسائل الهدايا"
+
+#: src/Admin/GettingStarted.php:310
+msgid ""
+"Turn on Gift note on a box's Box rules tab: the note goes with the order, to"
+" the e-mails and to the packing slip."
+msgstr ""
+"فعّل «رسالة الهدية» في تبويب «قواعد الصندوق» للصندوق: تُرسل الرسالة مع "
+"الطلب، وإلى رسائل البريد الإلكتروني وقسيمة التعبئة."
+
+#: src/Admin/GettingStarted.php:314
+msgid "Boxes in the cart and orders"
+msgstr "الصناديق في السلة والطلبات"
+
+#: src/Admin/GettingStarted.php:315
+msgid ""
+"How items show under their box, what a priced-in item says, and how boxes "
+"count in the cart."
+msgstr ""
+"كيف تظهر المنتجات تحت صندوقها، وما يُكتب بجانب المنتج المشمول في السعر، وكيف"
+" تُحتسب الصناديق في السلة."
+
+#: src/Admin/ProductPanels.php:48
+msgid "Box contents"
+msgstr "محتويات الصندوق"
+
+#: src/Admin/ProductPanels.php:55
+msgid "Box rules"
+msgstr "قواعد الصندوق"
+
+#. translators: %s: product name
+#: src/Admin/ProductPanels.php:264 views/admin/product/contents.php:82
+#, php-format
+msgid "Remove %s"
+msgstr "إزالة %s"
+
+#. translators: %s: product name
+#: src/Admin/ProductPanels.php:266 views/admin/product/contents.php:74
+#, php-format
+msgid "Minimum of %s"
+msgstr "الحد الأدنى لـ %s"
+
+#. translators: %s: product name
+#: src/Admin/ProductPanels.php:268 views/admin/product/contents.php:78
+#, php-format
+msgid "Maximum of %s"
+msgstr "الحد الأقصى لـ %s"
+
+#: src/Admin/ProductPanels.php:269 views/admin/product/contents.php:66
+msgid "All variations"
+msgstr "كل التنويعات"
+
+#: src/Admin/ProductPanels.php:271 views/admin/product/contents.php:60
+msgid "Drag to reorder"
+msgstr "اسحب لإعادة الترتيب"
+
+#: src/Box/ConfigurationValidator.php:71
+msgid "Your box is empty. Choose some items first."
+msgstr "صندوقك فارغ. اختر بعض المنتجات أولًا."
+
+#: src/Box/ConfigurationValidator.php:76
+msgid "An item you chose cannot go in this box."
+msgstr "لا يمكن وضع منتج اخترته في هذا الصندوق."
+
+#. translators: 1: maximum quantity, 2: item name
+#: src/Box/ConfigurationValidator.php:85
+#, php-format
+msgid "You can put at most %1$d of %2$s in this box."
+msgstr "يمكنك وضع %1$d على الأكثر من المنتج %2$s في هذا الصندوق."
+
+#. translators: %s: item name
+#: src/Box/ConfigurationValidator.php:93
+#, php-format
+msgid "%s is out of stock."
+msgstr "المنتج %s غير متوفر في المخزون."
+
+#. translators: 1: quantity in stock, 2: item name
+#: src/Box/ConfigurationValidator.php:96
+#, php-format
+msgid "Only %1$d of %2$s left in stock."
+msgstr "لم يتبقَّ في المخزون من المنتج %2$s سوى %1$d."
+
+#. translators: 1: minimum quantity, 2: item name
+#: src/Box/ConfigurationValidator.php:105
+#, php-format
+msgid "This box needs at least %1$d of %2$s."
+msgstr "يحتاج هذا الصندوق إلى %1$d على الأقل من المنتج %2$s."
+
+#. translators: %d: number of items still missing
+#: src/Box/ConfigurationValidator.php:112
+#, php-format
+msgid "Add %d more item to fill the box."
+msgid_plural "Add %d more items to fill the box."
+msgstr[0] "أضف %d منتج آخر لملء الصندوق."
+msgstr[1] "أضف منتجًا آخر لملء الصندوق."
+msgstr[2] "أضف منتجين آخرين لملء الصندوق."
+msgstr[3] "أضف %d منتجات أخرى لملء الصندوق."
+msgstr[4] "أضف %d منتجًا آخر لملء الصندوق."
+msgstr[5] "أضف %d منتج آخر لملء الصندوق."
+
+#. translators: %d: number of items over the limit
+#: src/Box/ConfigurationValidator.php:118
+#, php-format
+msgid "Remove %d item: the box is too full."
+msgid_plural "Remove %d items: the box is too full."
+msgstr[0] "أزل %d منتج: الصندوق ممتلئ أكثر من اللازم."
+msgstr[1] "أزل منتجًا واحدًا: الصندوق ممتلئ أكثر من اللازم."
+msgstr[2] "أزل منتجين: الصندوق ممتلئ أكثر من اللازم."
+msgstr[3] "أزل %d منتجات: الصندوق ممتلئ أكثر من اللازم."
+msgstr[4] "أزل %d منتجًا: الصندوق ممتلئ أكثر من اللازم."
+msgstr[5] "أزل %d منتج: الصندوق ممتلئ أكثر من اللازم."
+
+#: src/Cart/CartDisplay.php:131 src/Order/OrderItems.php:207
+msgid "Box total"
+msgstr "إجمالي الصندوق"
+
+#: src/Cart/CartDisplay.php:141
+msgid "Per box"
+msgstr "لكل صندوق"
+
+#: src/Cart/CartDisplay.php:183 src/Frontend/Assets.php:36
+#: src/Order/OrderItems.php:169 src/Settings/Sections/GeneralSection.php:39
+msgid "Included"
+msgstr "مشمول"
+
+#: src/Cart/CartManager.php:150
+msgid "Choose the items for your box first."
+msgstr "اختر منتجات صندوقك أولًا."
+
+#: src/Cart/CartManager.php:407
+msgid ""
+"Items cannot be taken out of a box on their own, so the whole box was "
+"removed."
+msgstr "لا يمكن إخراج المنتجات من الصندوق منفردة، لذلك أُزيل الصندوق بالكامل."
+
+#. translators: %s: box name
+#: src/Cart/CartManager.php:481
+#, php-format
+msgid ""
+"%s was removed from your cart because one of its items is no longer "
+"available."
+msgstr "أُزيل الصندوق %s من سلتك لأن أحد منتجاته لم يعد متاحًا."
+
+#: src/Cart/CartManager.php:505
+msgid ""
+"A box without its items was removed from your cart. Choose the items and add"
+" it again."
+msgstr "أُزيل صندوق بلا منتجات من سلتك. اختر المنتجات وأضفه مرة أخرى."
+
+#. translators: 1: box name, 2: reasons
+#: src/Cart/CartManager.php:525
+#, php-format
+msgid "%1$s was removed from your cart: %2$s"
+msgstr "أُزيل الصندوق %1$s من سلتك: %2$s"
+
+#: src/Cart/StoreApi.php:97
+msgid "Choose the items for your box on its product page."
+msgstr "اختر منتجات صندوقك في صفحة المنتج الخاصة به."
+
+#: src/Cart/StoreApi.php:128
+msgid ""
+"A box in your cart has no items. Remove it and add it again from its product"
+" page."
+msgstr ""
+"يوجد في سلتك صندوق بلا منتجات. أزله وأضفه مرة أخرى من صفحة المنتج الخاصة به."
+
+#. translators: 1: box name, 2: reasons
+#: src/Cart/StoreApi.php:146
+#, php-format
+msgid "%1$s: %2$s Remove the box, then build it again."
+msgstr "الصندوق %1$s: %2$s أزل الصندوق، ثم كوّنه من جديد."
+
+#. translators: 1: item name, 2: box name
+#: src/Cart/StoreApi.php:182
+#, php-format
+msgid ""
+"%1$s is part of %2$s and cannot be removed on its own. Remove the box "
+"instead."
+msgstr ""
+"المنتج %1$s جزء من الصندوق %2$s ولا يمكن إزالته منفردًا. أزل الصندوق بدلًا "
+"من ذلك."
+
+#: src/Cart/StoreApi.php:326
+msgid "box for a box line, item for an item inside a box."
+msgstr "القيمة box لبند الصندوق، والقيمة item لمنتج داخل الصندوق."
+
+#. translators: 1: minimum items, 2: maximum items
+#: src/Frontend/AddToCartRenderer.php:506
+#, php-format
+msgid "Choose %1$d to %2$d items."
+msgstr "اختر عددًا من المنتجات بين %1$d و%2$d."
+
+#. translators: %d: minimum items
+#: src/Frontend/AddToCartRenderer.php:510
+#, php-format
+msgid "Choose at least %d item."
+msgid_plural "Choose at least %d items."
+msgstr[0] "اختر %d منتج على الأقل."
+msgstr[1] "اختر منتجًا واحدًا على الأقل."
+msgstr[2] "اختر منتجين على الأقل."
+msgstr[3] "اختر %d منتجات على الأقل."
+msgstr[4] "اختر %d منتجًا على الأقل."
+msgstr[5] "اختر %d منتج على الأقل."
+
+#. translators: %s: discount amount
+#: src/Frontend/AddToCartRenderer.php:528
+#, php-format
+msgid "Box discount: %s off"
+msgstr "خصم الصندوق: %s"
+
+#. translators: %s: percentage
+#: src/Frontend/AddToCartRenderer.php:533
+#, php-format
+msgid "%s%% off every item in this box"
+msgstr "خصم %s%% على كل منتج في هذا الصندوق"
+
+#. translators: %s: fee
+#: src/Frontend/AddToCartRenderer.php:538
+#, php-format
+msgid "Box fee: %s"
+msgstr "رسوم الصندوق: %s"
+
+#: src/Frontend/AddToCartRenderer.php:557
+msgid "Your box is ready"
+msgstr "صندوقك جاهز"
+
+#. translators: {over} is a placeholder; keep it as it is.
+#: src/Frontend/AddToCartRenderer.php:559
+msgid "Remove {over} to fit the box"
+msgstr "أزل {over} ليتسع الصندوق لاختياراتك"
+
+#: src/Frontend/AddToCartRenderer.php:560
+msgid "The box is full"
+msgstr "الصندوق ممتلئ"
+
+#. translators: {name} and {max} are placeholders; keep them as they are.
+#: src/Frontend/AddToCartRenderer.php:562
+msgid "No more {name} available for this box"
+msgstr "لا يمكن إضافة المزيد من {name} إلى هذا الصندوق"
+
+#. translators: {name} and {min} are placeholders; keep them as they are.
+#: src/Frontend/AddToCartRenderer.php:564
+msgid "Every box has at least {min} {name}"
+msgstr "يحتوي كل صندوق على {min} على الأقل من {name}"
+
+#: src/Frontend/AddToCartRenderer.php:565
+msgid "The items could not be loaded. Please try again."
+msgstr "تعذّر تحميل المنتجات. يُرجى المحاولة مرة أخرى."
+
+#. translators: {remaining} and {group} are placeholders; keep them as they
+#. are.
+#: src/Frontend/AddToCartRenderer.php:567
+msgid "Choose {remaining} more from {group}"
+msgstr "اختر {remaining} أخرى من القسم {group}"
+
+#. translators: {over} and {group} are placeholders; keep them as they are.
+#: src/Frontend/AddToCartRenderer.php:569
+msgid "Remove {over} from {group}"
+msgstr "أزل {over} من القسم {group}"
+
+#. translators: {group} is a placeholder; keep it as it is.
+#: src/Frontend/AddToCartRenderer.php:571
+msgid "{group} is full"
+msgstr "القسم {group} ممتلئ"
+
+#. translators: {group} is a placeholder; keep it as it is.
+#: src/Frontend/AddToCartRenderer.php:573
+msgid "Fill {group} first"
+msgstr "املأ القسم {group} أولًا"
+
+#. translators: {selected}, {min} and {max} are placeholders; keep them as
+#. they are.
+#: src/Frontend/AddToCartRenderer.php:575
+msgid "{selected} of {size}"
+msgstr "{selected} من {size}"
+
+#. translators: {amount} is a placeholder; keep it as it is.
+#: src/Frontend/AddToCartRenderer.php:577
+msgid "Add {amount} more to reach the minimum box value"
+msgstr "أضف ما قيمته {amount} للوصول إلى الحد الأدنى لقيمة الصندوق"
+
+#. translators: {amount} is a placeholder; keep it as it is.
+#: src/Frontend/AddToCartRenderer.php:579
+msgid "Remove items worth {amount} to stay within the box value"
+msgstr "أزل منتجات بقيمة {amount} لتبقى ضمن قيمة الصندوق"
+
+#: src/Frontend/BuilderPlacement.php:105
+#: src/Modules/Customizer/LayoutCustomizer.php:97
+msgid "Choose the items for your box below"
+msgstr "اختر منتجات صندوقك أدناه"
+
+#: src/Frontend/ItemsEndpoint.php:48
+msgid "This box is not available."
+msgstr "هذا الصندوق غير متاح."
+
+#. translators: {selected} and {size} are placeholders; keep them as they are.
+#: src/Frontend/LayoutSettings.php:64
+msgid "{selected} of {size} selected"
+msgstr "تم اختيار {selected} من {size}"
+
+#. translators: {remaining} is a placeholder; keep it as it is.
+#: src/Frontend/LayoutSettings.php:66
+msgid "Choose {remaining} more"
+msgstr "اختر {remaining} أخرى"
+
+#: src/Frontend/LayoutSettings.php:67
+msgid "Your box is full"
+msgstr "صندوقك ممتلئ"
+
+#: src/Frontend/LayoutSettings.php:68 src/Product/BoxProduct.php:372
+msgid "Add box to cart"
+msgstr "أضف الصندوق إلى السلة"
+
+#: src/Integrations/Plugins/MixAndMatch.php:23
+msgid ""
+"Can run alongside: its containers and these boxes are separate product types"
+" with their own cart data, so existing products keep working."
+msgstr ""
+"يمكن تشغيلهما معًا: حاوياته وهذه الصناديق أنواع منتجات منفصلة لكل منها "
+"بيانات سلة خاصة، لذا تستمر المنتجات الحالية في العمل."
+
+#: src/Integrations/Plugins/Multicurrency.php:23
+msgid ""
+"Boxes sell in every currency: item prices, box prices, fees and fixed box "
+"discounts follow the shopper's currency."
+msgstr ""
+"تُباع الصناديق بكل العملات: أسعار المنتجات وأسعار الصناديق والرسوم وخصومات "
+"الصناديق الثابتة تتبع عملة المتسوق."
+
+#: src/Integrations/Plugins/Paperwork.php:35
+msgid ""
+"Invoices list a fixed-price box once with its contents; packing slips list "
+"every item; gift notes print on the gift receipt."
+msgstr ""
+"تعرض الفواتير الصندوق ذا السعر الثابت مرة واحدة مع محتوياته؛ وتعرض قسائم "
+"التعبئة كل منتج؛ وتُطبع رسائل الهدايا على إيصال الهدية."
+
+#: src/Integrations/Plugins/ProductAddons.php:26
+msgid ""
+"Options on a box, such as gift wrap or a printed card, are priced on the box"
+" line and kept when the box is edited from the cart."
+msgstr ""
+"الخيارات على الصندوق، مثل تغليف الهدايا أو بطاقة مطبوعة، تُسعَّر في بند "
+"الصندوق وتُحفظ عند تعديل الصندوق من السلة."
+
+#: src/Integrations/Plugins/ProductBundles.php:22
+msgid ""
+"Can run alongside: bundles and boxes are separate product types with their "
+"own cart data."
+msgstr ""
+"يمكن تشغيلهما معًا: الحزم والصناديق أنواع منتجات منفصلة لكل منها بيانات سلة "
+"خاصة."
+
+#: src/Integrations/Plugins/Subscriptions.php:24
+msgid ""
+"Boxes are kept out of subscription plans, so shoppers buy them once. Other "
+"products keep their plans."
+msgstr ""
+"تُستبعد الصناديق من خطط الاشتراك، لذا يشتريها المتسوقون مرة واحدة. تحتفظ "
+"المنتجات الأخرى بخططها."
+
+#: src/Integrations/Plugins/TieredPricing.php:26
+msgid ""
+"Quantity tiers on a fixed-price box apply by the number of boxes. Items "
+"inside a box keep the box's price."
+msgstr ""
+"تُطبَّق مستويات الكمية على الصندوق ذي السعر الثابت حسب عدد الصناديق. تحتفظ "
+"المنتجات داخل الصندوق بسعر الصندوق."
+
+#: src/Integrations/Plugins/TieredPricing.php:57
+msgid "Tiers for items in boxes priced per item"
+msgstr "مستويات للمنتجات في الصناديق المسعّرة لكل منتج"
+
+#: src/Integrations/Plugins/TieredPricing.php:58
+msgid ""
+"Items inside a box priced per item follow their own quantity tiers, before "
+"the box discount. Off: they use their regular price."
+msgstr ""
+"تتبع المنتجات داخل الصندوق المسعّر لكل منتج مستويات الكمية الخاصة بها، قبل "
+"خصم الصندوق. عند الإيقاف: تُستخدم أسعارها العادية."
+
+#: src/Integrations/Plugins/Wpml.php:22
+msgid ""
+"Translated boxes keep their items, sizes and prices; texts come from the "
+"translation files."
+msgstr ""
+"تحتفظ الصناديق المترجمة بمنتجاتها وأحجامها وأسعارها؛ وتأتي النصوص من ملفات "
+"الترجمة."
+
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:26
+msgid "Box-only items"
+msgstr "منتجات للصناديق فقط"
+
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:30
+msgid ""
+"Mark products or variations as \"Sell only inside a box\": shoppers can "
+"choose them in a box but cannot buy them on their own."
+msgstr ""
+"ضع على المنتجات أو التنويعات علامة «البيع داخل صندوق فقط»: يمكن للمتسوقين "
+"اختيارها في صندوق لكن لا يمكنهم شراؤها منفردة."
+
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:56
+msgid "Sell only inside a box"
+msgstr "البيع داخل صندوق فقط"
+
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:57
+msgid ""
+"Shoppers can choose this product in a box but cannot buy it on its own. For "
+"a variable product, this covers every variation."
+msgstr ""
+"يمكن للمتسوقين اختيار هذا المنتج في صندوق لكن لا يمكنهم شراؤه منفردًا. في "
+"المنتج المتغير، يشمل ذلك كل التنويعات."
+
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:87
+msgid ""
+"Shoppers can choose this variation in a box but cannot buy it on its own."
+msgstr ""
+"يمكن للمتسوقين اختيار هذه التنويعة في صندوق لكن لا يمكنهم شراؤها منفردة."
+
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:88
+msgid "Only inside a box"
+msgstr "داخل صندوق فقط"
+
+#. translators: %s: links to boxes
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:170
+#, php-format
+msgid "Sold only inside a box. Choose it in: %s"
+msgstr "يُباع داخل صندوق فقط. اختره في: %s"
+
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:172
+msgid "Sold only inside a box."
+msgstr "يُباع داخل صندوق فقط."
+
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:184
+msgid "Choose in a box"
+msgstr "اختر ضمن صندوق"
+
+#. translators: 1: product name, 2: link to a box
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:219
+#, php-format
+msgid "%1$s is sold only inside a box. Choose it in %2$s."
+msgstr "المنتج %1$s يُباع داخل صندوق فقط. اختره في %2$s."
+
+#. translators: %s: product name
+#: src/Modules/BoxOnlyItems/BoxOnlyItemsModule.php:223
+#, php-format
+msgid "%s is sold only inside a box."
+msgstr "المنتج %s يُباع داخل صندوق فقط."
+
+#: src/Modules/Customizer/CustomizerModule.php:20
+msgid "Layout customizer"
+msgstr "محرر التخطيط"
+
+#: src/Modules/Customizer/CustomizerModule.php:24
+msgid ""
+"Choose how the box builder looks, with a live preview: grid or list, "
+"columns, images, steppers, counter, colours and wording."
+msgstr ""
+"اختر مظهر منشئ الصندوق، مع معاينة مباشرة: شبكة أو قائمة، والأعمدة، والصور، "
+"وأزرار الكمية، والعدّاد، والألوان والنصوص."
+
+#: src/Modules/Customizer/CustomizerModule.php:47
+#: src/Modules/Customizer/LayoutCustomizer.php:95
+msgid "Box builder layout"
+msgstr "تخطيط منشئ الصندوق"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:100
+msgid ""
+"A box can still choose its own layout and columns on its Box rules tab."
+msgstr ""
+"لا يزال بإمكان كل صندوق اختيار تخطيطه وأعمدته الخاصة في تبويب «قواعد "
+"الصندوق»."
+
+#: src/Modules/Customizer/LayoutCustomizer.php:102
+msgid "Priced per item"
+msgstr "سعر لكل منتج"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:103
+msgid "Fixed price"
+msgstr "سعر ثابت"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:108
+#: views/admin/product/rules.php:151
+msgid "Grid"
+msgstr "شبكة"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:108
+msgid "Cards with images"
+msgstr "بطاقات بالصور"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:109
+#: views/admin/product/rules.php:152
+msgid "List"
+msgstr "قائمة"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:109
+msgid "A table, one item per row"
+msgstr "جدول، منتج واحد في كل صف"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:112
+msgid "Next to the image"
+msgstr "بجانب الصورة"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:112
+msgid "Where add to cart usually is"
+msgstr "حيث يوجد زر الإضافة إلى السلة عادةً"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:113
+msgid "Full width"
+msgstr "بعرض كامل"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:113
+msgid "Under the image, room for more columns"
+msgstr "تحت الصورة، مساحة لأعمدة أكثر"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:123
+msgid "Square"
+msgstr "مربعة"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:124
+msgid "Portrait"
+msgstr "عمودية"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:125
+msgid "Landscape"
+msgstr "أفقية"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:126
+msgid "No images"
+msgstr "بلا صور"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:129
+#: src/Modules/Customizer/LayoutCustomizer.php:134
+#: src/Modules/Customizer/LayoutCustomizer.php:151
+msgid "Hide"
+msgstr "إخفاء"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:130
+#: src/Modules/Customizer/LayoutCustomizer.php:133
+msgid "Show"
+msgstr "إظهار"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:137
+msgid "Steppers"
+msgstr "زائد وناقص"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:137
+msgid "Minus, quantity, plus"
+msgstr "ناقص، الكمية، زائد"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:138
+msgid "Tap to add"
+msgstr "انقر للإضافة"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:138
+msgid "One Add button, then steppers"
+msgstr "زر «إضافة» واحد، ثم زائد وناقص"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:141
+msgid "Text"
+msgstr "نص"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:142
+msgid "Progress bar"
+msgstr "شريط التقدم"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:143
+msgid "Slots"
+msgstr "خانات"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:146
+msgid "Stays at the bottom"
+msgstr "يبقى في الأسفل"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:147
+msgid "Under the items"
+msgstr "تحت المنتجات"
+
+#: src/Modules/Customizer/LayoutCustomizer.php:150
+msgid "Show, greyed out"
+msgstr "إظهار بلون باهت"
+
+#: src/Modules/Customizer/PreviewBox.php:27
+msgid "Sample box"
+msgstr "صندوق نموذجي"
+
+#: src/Modules/Customizer/PreviewBox.php:63
+msgid "Dark chocolate"
+msgstr "شوكولاتة داكنة"
+
+#: src/Modules/Customizer/PreviewBox.php:64
+msgid "Sea salt caramel"
+msgstr "كراميل بملح البحر"
+
+#: src/Modules/Customizer/PreviewBox.php:65
+msgid "Hazelnut praline"
+msgstr "برالين البندق"
+
+#: src/Modules/Customizer/PreviewBox.php:66
+msgid "Raspberry truffle"
+msgstr "ترافل بالتوت"
+
+#: src/Modules/Customizer/PreviewBox.php:67
+msgid "Espresso bean"
+msgstr "حبة إسبريسو"
+
+#: src/Modules/Customizer/PreviewBox.php:68
+msgid "Orange peel"
+msgstr "قشر البرتقال"
+
+#: src/Modules/Customizer/PreviewBox.php:83
+msgid "A short description of the item, as the product shows it."
+msgstr "وصف قصير للمنتج، كما يظهر في صفحته."
+
+#: src/Modules/EditInCart/EditInCartModule.php:34
+msgid "Edit box in cart"
+msgstr "تعديل الصندوق في السلة"
+
+#: src/Modules/EditInCart/EditInCartModule.php:38
+msgid ""
+"An \"Edit box\" link in the cart opens the box with its items chosen, so "
+"shoppers can change it without starting again."
+msgstr ""
+"رابط «تعديل الصندوق» في السلة يفتح الصندوق مع منتجاته المختارة، ليتمكن "
+"المتسوقون من تغييره دون البدء من جديد."
+
+#: src/Modules/EditInCart/EditInCartModule.php:119
+msgid "Update box"
+msgstr "تحديث الصندوق"
+
+#: src/Modules/EditInCart/EditInCartModule.php:190
+msgid "Your box has been updated."
+msgstr "تم تحديث صندوقك."
+
+#: src/Modules/GiftNote/GiftNoteModule.php:39
+#: src/Modules/GiftNote/GiftNoteModule.php:186
+#: src/Modules/GiftNote/GiftNoteModule.php:216
+#: views/admin/product/rules.php:176
+msgid "Gift note"
+msgstr "رسالة الهدية"
+
+#: src/Modules/GiftNote/GiftNoteModule.php:43
+msgid ""
+"Shoppers can add a note to a box. It shows in the cart, the order, e-mails "
+"and packing slips. Turn it on per box on its Box rules tab."
+msgstr ""
+"يمكن للمتسوقين إضافة رسالة إلى الصندوق. تظهر في السلة والطلب ورسائل البريد "
+"الإلكتروني وقسائم التعبئة. فعّلها لكل صندوق في تبويب «قواعد الصندوق»."
+
+#. translators: %d: maximum number of characters
+#: src/Modules/GiftNote/GiftNoteModule.php:109
+#: src/Modules/GiftNote/GiftNoteModule.php:166
+#, php-format
+msgid "The gift note can be at most %d characters long."
+msgstr "عدد أحرف رسالة الهدية: %d كحد أقصى."
+
+#: src/Modules/Shortcode/ShortcodeModule.php:24
+msgid "Shortcode"
+msgstr "الرمز القصير"
+
+#. translators: %s: shortcode example
+#: src/Modules/Shortcode/ShortcodeModule.php:29
+#, php-format
+msgid "Put a box builder on any page with %s."
+msgstr "ضع منشئ صندوق في أي صفحة باستخدام %s."
+
+#. translators: 1: quantity, 2: item name
+#: src/Order/OrderItems.php:107
+#, php-format
+msgid "%1$d &times; %2$s"
+msgstr "%1$d &times; %2$s"
+
+#: src/Order/OrderItems.php:125
+msgid "Contents"
+msgstr "المحتويات"
+
+#: src/Order/OrderItems.php:129
+msgid "Part of"
+msgstr "جزء من"
+
+#. translators: %s: box name
+#: src/Order/OrderItems.php:284
+#, php-format
+msgid ""
+"%s was added without its contents. Add the items that go in the box as "
+"separate lines."
+msgstr ""
+"أُضيف الصندوق %s بدون محتوياته. أضف المنتجات التي يتضمنها الصندوق كبنود "
+"منفصلة."
+
+#. translators: %s: minimum WooCommerce version
+#: src/Plugin.php:143
+#, php-format
+msgid "U2Code Build a Box needs WooCommerce %s or newer."
+msgstr "يتطلب U2Code Build a Box إصدار WooCommerce %s أو أحدث."
+
+#: src/Product/BoxProduct.php:364
+msgid "Choose items"
+msgstr "اختر المنتجات"
+
+#: src/Product/BoxProduct.php:364
+msgid "Read more"
+msgstr "اقرأ المزيد"
+
+#: src/Product/ProductType.php:25
+msgid "Box (build your own)"
+msgstr "صندوق (يكوّنه المتسوق)"
+
+#: src/Settings/CustomOptions/IncludedLabelOption.php:62
+msgid "A label"
+msgstr "تسمية"
+
+#: src/Settings/CustomOptions/IncludedLabelOption.php:63
+msgid "Nothing"
+msgstr "لا شيء"
+
+#: src/Settings/CustomOptions/IncludedLabelOption.php:86
+msgid "In the cart"
+msgstr "في السلة"
+
+#: src/Settings/CustomOptions/IncludedLabelOption.php:88
+msgid "Beer box"
+msgstr "صندوق بيرة"
+
+#: src/Settings/CustomOptions/IncludedLabelOption.php:91
+msgid "Pale Ale"
+msgstr "Pale Ale"
+
+#: src/Settings/CustomOptions/IncludedLabelOption.php:91
+msgid "Oatmeal Stout"
+msgstr "Oatmeal Stout"
+
+#: src/Settings/CustomOptions/IntegrationOption.php:86
+#: src/Settings/CustomOptions/IntegrationOption.php:180
+msgid "Box options"
+msgstr "خيارات الصندوق"
+
+#: src/Settings/CustomOptions/IntegrationOption.php:120
+#: views/admin/getting-started.php:140
+msgid "Previous plugins"
+msgstr "الإضافات السابقة"
+
+#: src/Settings/CustomOptions/IntegrationOption.php:123
+#: views/admin/getting-started.php:143
+msgid "Next plugins"
+msgstr "الإضافات التالية"
+
+#: src/Settings/CustomOptions/IntegrationOption.php:174
+#: src/Settings/CustomOptions/IntegrationOption.php:238
+#: views/admin/getting-started.php:158
+msgid "Active"
+msgstr "نشطة"
+
+#: src/Settings/CustomOptions/IntegrationOption.php:184
+#: views/admin/getting-started.php:164
+msgid "Activate"
+msgstr "تنشيط"
+
+#. translators: %s: plugin name
+#: src/Settings/CustomOptions/IntegrationOption.php:187
+#: views/admin/getting-started.php:167
+#, php-format
+msgid "Install %s"
+msgstr "تثبيت %s"
+
+#. translators: %s: plugin name
+#: src/Settings/CustomOptions/IntegrationOption.php:188
+#: views/admin/getting-started.php:168
+msgid "Install and activate"
+msgstr "التثبيت والتنشيط"
+
+#: src/Settings/CustomOptions/IntegrationOption.php:191
+#: views/admin/getting-started.php:170
+msgid "Learn more"
+msgstr "اعرف المزيد"
+
+#. translators: %s: plugin name
+#: src/Settings/CustomOptions/IntegrationOption.php:218
+#, php-format
+msgid "Integration with %s"
+msgstr "التكامل مع %s"
+
+#: src/Settings/CustomOptions/IntegrationOption.php:231
+msgid "Inactive"
+msgstr "غير نشطة"
+
+#: src/Settings/CustomOptions/IntegrationOption.php:235
+msgid "Not installed"
+msgstr "غير مثبتة"
+
+#: src/Settings/CustomOptions/ModuleOption.php:42
+msgid "Save changes to apply"
+msgstr "احفظ التغييرات لتطبيقها"
+
+#: src/Settings/CustomOptions/SwitchRowOption.php:45
+msgid "On"
+msgstr "تشغيل"
+
+#: src/Settings/CustomOptions/SwitchRowOption.php:46
+msgid "Off"
+msgstr "إيقاف"
+
+#: src/Settings/CustomOptions/TeaserOption.php:37
+#: src/Settings/Sections/AdvancedSection.php:126
+#: views/admin/product/rules.php:191 views/admin/settings/header.php:22
+msgid "Premium"
+msgstr "بريميوم"
+
+#: src/Settings/CustomOptions/TeaserOption.php:41
+#: views/admin/product/rules.php:194
+msgid "Upgrade"
+msgstr "ترقية"
+
+#: src/Settings/CustomOptions/UtilitiesOption.php:118
+msgid ""
+"A lookup table of which boxes contain each product, variation and category. "
+"It keeps boxes up to date when a product changes. It is filled when a box is"
+" saved."
+msgstr ""
+"جدول بحث يبيّن الصناديق التي تحتوي على كل منتج وتنويعة وتصنيف. يُبقي "
+"الصناديق محدّثة عند تغيّر أي منتج. يُملأ عند حفظ صندوق."
+
+#: src/Settings/CustomOptions/UtilitiesOption.php:120
+msgid "Status"
+msgstr "الحالة"
+
+#: src/Settings/CustomOptions/UtilitiesOption.php:123
+msgid "Ready"
+msgstr "جاهز"
+
+#: src/Settings/CustomOptions/UtilitiesOption.php:123
+msgid "Not created"
+msgstr "لم يُنشأ"
+
+#: src/Settings/CustomOptions/UtilitiesOption.php:126
+msgid "Deactivate and activate the plugin to create it."
+msgstr "ألغِ تنشيط الإضافة ثم نشّطها لإنشائه."
+
+#: src/Settings/CustomOptions/UtilitiesOption.php:129
+msgid "Table"
+msgstr "الجدول"
+
+#: src/Settings/CustomOptions/UtilitiesOption.php:131
+msgid "Rows"
+msgstr "الصفوف"
+
+#: src/Settings/Sections/AdvancedSection.php:37
+msgid "Advanced"
+msgstr "متقدم"
+
+#: src/Settings/Sections/AdvancedSection.php:52
+msgid "Utilities"
+msgstr "الأدوات"
+
+#: src/Settings/Sections/AdvancedSection.php:53
+msgid "Clean up the plugin's data and check the box index."
+msgstr "تنظيف بيانات الإضافة وفحص فهرس الصناديق."
+
+#: src/Settings/Sections/AdvancedSection.php:61
+msgid "When the plugin is deleted"
+msgstr "عند حذف الإضافة"
+
+#: src/Settings/Sections/AdvancedSection.php:64
+msgid "Data clean up"
+msgstr "تنظيف البيانات"
+
+#: src/Settings/Sections/AdvancedSection.php:68
+#: src/Settings/Sections/AdvancedSection.php:85
+msgid "Box index"
+msgstr "فهرس الصناديق"
+
+#: src/Settings/Sections/AdvancedSection.php:74
+msgid "Delete data on uninstall"
+msgstr "حذف البيانات عند إلغاء التثبيت"
+
+#: src/Settings/Sections/AdvancedSection.php:75
+msgid ""
+"When the plugin is deleted, also delete its settings and box data. Orders "
+"are never deleted."
+msgstr ""
+"عند حذف الإضافة، تُحذف أيضًا إعداداتها وبيانات الصناديق. لا تُحذف الطلبات "
+"أبدًا."
+
+#: src/Settings/Sections/AdvancedSection.php:114
+msgid "Box builder"
+msgstr "منشئ الصندوق"
+
+#: src/Settings/Sections/AdvancedSection.php:120
+msgid "Catalogue"
+msgstr "الكتالوج"
+
+#: src/Settings/Sections/AdvancedSection.php:164
+msgid "Modules"
+msgstr "الوحدات"
+
+#: src/Settings/Sections/AdvancedSection.php:165
+msgid ""
+"Turn off the features your store does not use. A module that is off adds "
+"nothing to your store."
+msgstr ""
+"أوقف الميزات التي لا يستخدمها متجرك. الوحدة المتوقفة لا تضيف شيئًا إلى "
+"متجرك."
+
+#: src/Settings/Sections/GeneralSection.php:21
+msgid "General"
+msgstr "عام"
+
+#: src/Settings/Sections/GeneralSection.php:27
+msgid "Cart and orders"
+msgstr "السلة والطلبات"
+
+#: src/Settings/Sections/GeneralSection.php:28
+msgid ""
+"How boxes and the items inside them show in the cart, at checkout and in "
+"orders."
+msgstr ""
+"كيف تظهر الصناديق والمنتجات بداخلها في السلة وعند إتمام الطلب وفي الطلبات."
+
+#: src/Settings/Sections/GeneralSection.php:35
+msgid "Items in a fixed-price box"
+msgstr "المنتجات في صندوق بسعر ثابت"
+
+#: src/Settings/Sections/GeneralSection.php:36
+msgid ""
+"The box has one price, so its items show this in place of a price: in the "
+"cart, at checkout, in orders and in e-mails."
+msgstr ""
+"للصندوق سعر واحد، لذا تعرض منتجاته هذا النص بدلًا من السعر: في السلة وعند "
+"إتمام الطلب وفي الطلبات ورسائل البريد الإلكتروني."
+
+#: src/Settings/Sections/GeneralSection.php:42
+msgid "Count a box as one item"
+msgstr "احتساب الصندوق كمنتج واحد"
+
+#: src/Settings/Sections/GeneralSection.php:43
+msgid "The cart item count shows boxes, not the items inside them."
+msgstr "يعرض عدد عناصر السلة الصناديق، لا المنتجات بداخلها."
+
+#: src/Settings/Sections/IntegrationsSection.php:32
+#: views/admin/getting-started.php:199
+msgid "Integrations"
+msgstr "التكاملات"
+
+#: src/Settings/Sections/IntegrationsSection.php:54
+msgid "U2Code plugins"
+msgstr "إضافات U2Code"
+
+#: src/Settings/Sections/IntegrationsSection.php:55
+msgid "More free plugins from the makers of Build a Box."
+msgstr "مزيد من الإضافات المجانية من صانعي Build a Box."
+
+#: src/Settings/Sections/IntegrationsSection.php:66
+msgid "Compatibility"
+msgstr "التوافق"
+
+#: src/Settings/Sections/IntegrationsSection.php:67
+msgid ""
+"Other plugins that change prices, options or orders. Each integration runs "
+"only while its plugin is active."
+msgstr ""
+"إضافات أخرى تغيّر الأسعار أو الخيارات أو الطلبات. يعمل كل تكامل فقط ما دامت "
+"إضافته نشطة."
+
+#: src/Settings/Sections/IntegrationsSection.php:70
+msgid "Box and bundle plugins"
+msgstr "إضافات الصناديق والحزم"
+
+#: src/Settings/Sections/IntegrationsSection.php:71
+msgid ""
+"Other plugins that sell bundles or boxes. Their products keep working next "
+"to yours."
+msgstr ""
+"إضافات أخرى تبيع الحزم أو الصناديق. تستمر منتجاتها في العمل بجانب منتجاتك."
+
+#: src/Settings/Sections/IntegrationsSection.php:74
+msgid "Translation"
+msgstr "الترجمة"
+
+#: src/Settings/SettingsPage.php:24 views/admin/settings/header.php:20
+#: views/admin/settings/welcome.php:24
+msgid "Build a Box"
+msgstr "Build a Box"
+
+#: src/Settings/SuitePlugins.php:21
+msgid ""
+"Quantity discounts and tier prices. Tiers on a fixed-price box count boxes; "
+"items inside keep the box price."
+msgstr ""
+"خصومات الكمية وأسعار المستويات. تحتسب المستويات على الصندوق ذي السعر الثابت "
+"عدد الصناديق؛ وتحتفظ المنتجات بداخله بسعر الصندوق."
+
+#: src/Settings/SuitePlugins.php:29
+msgid ""
+"Paid options such as gift wrap or a printed card, priced on the box with "
+"live totals."
+msgstr ""
+"خيارات مدفوعة مثل تغليف الهدايا أو بطاقة مطبوعة، تُسعَّر على الصندوق مع "
+"مجاميع مباشرة."
+
+#: src/Settings/SuitePlugins.php:37
+msgid ""
+"Sell in several currencies. Box and item prices follow the exchange rate, "
+"and the order is placed in the shopper's currency."
+msgstr ""
+"البيع بعدة عملات. تتبع أسعار الصناديق والمنتجات سعر الصرف، ويُقدَّم الطلب "
+"بعملة المتسوق."
+
+#: src/Settings/SuitePlugins.php:45
+msgid ""
+"Invoices, credit notes and packing slips with gap-free numbering and a "
+"visual template designer."
+msgstr ""
+"فواتير وإشعارات دائنة وقسائم تعبئة بترقيم متسلسل بلا فجوات ومصمم قوالب مرئي."
+
+#: src/Settings/SuitePlugins.php:53
+msgid ""
+"Change many prices at once by percentage, amount or formula, and preview "
+"before applying."
+msgstr ""
+"غيّر أسعارًا كثيرة دفعة واحدة بنسبة مئوية أو مبلغ أو معادلة، مع المعاينة قبل"
+" التطبيق."
+
+#: views/admin/getting-started.php:44
+msgid "Getting started with Build a Box"
+msgstr "البدء مع Build a Box"
+
+#. translators: 1: steps done, 2: steps in total, 3: "N steps left"
+#: views/admin/getting-started.php:51
+#, php-format
+msgid "%1$d of %2$d steps done, %3$s"
+msgstr "الخطوات المكتملة: %1$d من %2$d، %3$s"
+
+#. translators: %d: steps not done yet
+#: views/admin/getting-started.php:55
+#, php-format
+msgid "%d step left"
+msgid_plural "%d steps left"
+msgstr[0] "لا خطوات متبقية"
+msgstr[1] "خطوة واحدة متبقية"
+msgstr[2] "خطوتان متبقيتان"
+msgstr[3] "%d خطوات متبقية"
+msgstr[4] "%d خطوة متبقية"
+msgstr[5] "%d خطوة متبقية"
+
+#. translators: %d: steps in total
+#: views/admin/getting-started.php:60
+#, php-format
+msgid "All %d steps done. Your boxes are ready to sell."
+msgstr "اكتملت جميع الخطوات (%d). صناديقك جاهزة للبيع."
+
+#: views/admin/getting-started.php:65
+msgid "Setup marked as done"
+msgstr "تم تعليم الإعداد كمكتمل"
+
+#: views/admin/getting-started.php:66
+msgid "Show the steps again"
+msgstr "إظهار الخطوات مرة أخرى"
+
+#: views/admin/getting-started.php:70
+msgid "Mark setup as done"
+msgstr "تعليم الإعداد كمكتمل"
+
+#: views/admin/getting-started.php:77 views/admin/settings/header.php:46
+msgid "Contact us"
+msgstr "اتصل بنا"
+
+#: views/admin/getting-started.php:107
+msgid "skipped"
+msgstr "تم التخطي"
+
+#: views/admin/getting-started.php:109
+msgid "optional"
+msgstr "اختياري"
+
+#: views/admin/getting-started.php:112
+msgid "(done)"
+msgstr "(مكتملة)"
+
+#: views/admin/getting-started.php:124
+msgid "Undo skip"
+msgstr "التراجع عن التخطي"
+
+#: views/admin/getting-started.php:126
+msgid "Skip this step"
+msgstr "تخطي هذه الخطوة"
+
+#: views/admin/getting-started.php:137
+msgid "Pairs with Build a Box"
+msgstr "تتكامل مع Build a Box"
+
+#: views/admin/getting-started.php:139
+msgid "All integrations"
+msgstr "كل التكاملات"
+
+#: views/admin/getting-started.php:183
+msgid "Good to know"
+msgstr "معلومات مفيدة"
+
+#: views/admin/getting-started.php:201
+msgid "Leave a review"
+msgstr "اترك تقييمًا"
+
+#: views/admin/product/contents.php:27
+msgid "Categories and tags (updates itself as you add products)"
+msgstr "التصنيفات والوسوم (تتحدّث تلقائيًا عند إضافة منتجات)"
+
+#: views/admin/product/contents.php:36
+msgid "Add items"
+msgstr "إضافة منتجات"
+
+#: views/admin/product/contents.php:44
+msgid "Items in this box"
+msgstr "المنتجات في هذا الصندوق"
+
+#: views/admin/product/contents.php:47
+msgid "Order"
+msgstr "الترتيب"
+
+#: views/admin/product/contents.php:56
+msgid "No items yet. Search above to add the products shoppers choose from."
+msgstr ""
+"لا توجد منتجات بعد. ابحث أعلاه لإضافة المنتجات التي يختار منها المتسوقون."
+
+#: views/admin/product/contents.php:88
+msgid ""
+"A minimum makes an item part of every box. Leave the maximum empty for no "
+"limit."
+msgstr ""
+"الحد الأدنى يجعل المنتج جزءًا من كل صندوق. اترك الحد الأقصى فارغًا لعدم وضع "
+"حد."
+
+#: views/admin/product/contents.php:111
+msgid "Leave out"
+msgstr "استبعاد"
+
+#: views/admin/product/contents.php:113
+msgid "Products or variations to leave out"
+msgstr "منتجات أو تنويعات لاستبعادها"
+
+#: views/admin/product/contents.php:124
+msgid "Maximum of each item"
+msgstr "الحد الأقصى لكل منتج"
+
+#: views/admin/product/contents.php:142
+msgid "Show items"
+msgstr "عرض المنتجات"
+
+#: views/admin/product/contents.php:145
+msgid "In the order you added them"
+msgstr "بترتيب إضافتها"
+
+#: views/admin/product/contents.php:146
+msgid "By name"
+msgstr "حسب الاسم"
+
+#: views/admin/product/contents.php:147
+msgid "By price, lowest first"
+msgstr "حسب السعر، الأقل أولًا"
+
+#: views/admin/product/contents.php:148
+msgid "By the products' menu order"
+msgstr "حسب «ترتيب القائمة» للمنتجات"
+
+#: views/admin/product/rules.php:27
+msgid "An exact number of items"
+msgstr "عدد محدد من المنتجات"
+
+#: views/admin/product/rules.php:28
+msgid "A range of items"
+msgstr "نطاق من المنتجات"
+
+#: views/admin/product/rules.php:35
+msgid "Items (minimum for a range)"
+msgstr "عدد المنتجات (الحد الأدنى للنطاق)"
+
+#: views/admin/product/rules.php:47
+msgid "Maximum items"
+msgstr "الحد الأقصى للمنتجات"
+
+#: views/admin/product/rules.php:69
+msgid "One fixed price for the box"
+msgstr "سعر ثابت واحد للصندوق"
+
+#: views/admin/product/rules.php:70
+msgid "The sum of the chosen items"
+msgstr "مجموع المنتجات المختارة"
+
+#: views/admin/product/rules.php:73
+msgid "A fixed price uses the Regular and Sale price on the General tab."
+msgstr "يستخدم السعر الثابت «السعر العادي» و«سعر البيع» من تبويب «عام»."
+
+#: views/admin/product/rules.php:79
+msgid "Box discount"
+msgstr "خصم الصندوق"
+
+#: views/admin/product/rules.php:83
+msgid "No discount"
+msgstr "بلا خصم"
+
+#: views/admin/product/rules.php:85
+msgid "Fixed amount off the box"
+msgstr "مبلغ ثابت يُخصم من الصندوق"
+
+#: views/admin/product/rules.php:92
+msgid "Discount"
+msgstr "الخصم"
+
+#. translators: %s: currency symbol
+#: views/admin/product/rules.php:102
+#, php-format
+msgid "Box fee (%s)"
+msgstr "رسوم الصندوق (%s)"
+
+#: views/admin/product/rules.php:107
+msgid "Added to every box, for example for packaging."
+msgstr "تُضاف إلى كل صندوق، مثلًا مقابل التغليف."
+
+#: views/admin/product/rules.php:118
+msgid "Shipping"
+msgstr "الشحن"
+
+#: views/admin/product/rules.php:121
+msgid "Packed together in one box"
+msgstr "تُغلَّف معًا في صندوق واحد"
+
+#: views/admin/product/rules.php:122
+msgid "Each item ships on its own"
+msgstr "يُشحن كل منتج على حدة"
+
+#: views/admin/product/rules.php:123
+msgid "Nothing ships"
+msgstr "بلا شحن"
+
+#: views/admin/product/rules.php:130
+msgid "Shipping weight"
+msgstr "وزن الشحن"
+
+#: views/admin/product/rules.php:134
+msgid "The box's own weight (Shipping tab)"
+msgstr "وزن الصندوق نفسه (تبويب «الشحن»)"
+
+#: views/admin/product/rules.php:135
+msgid "The box's weight plus the items inside"
+msgstr "وزن الصندوق مضافًا إليه المنتجات بداخله"
+
+#: views/admin/product/rules.php:147 assets/build/admin/customizer.js:1
+msgid "Layout"
+msgstr "التخطيط"
+
+#: views/admin/product/rules.php:150 views/admin/product/rules.php:162
+msgid "Store default"
+msgstr "افتراضي المتجر"
+
+#: views/admin/product/rules.php:159
+msgid "Grid columns"
+msgstr "أعمدة الشبكة"
+
+#: views/admin/product/rules.php:178
+msgid "Let shoppers add a note for the recipient"
+msgstr "اسمح للمتسوقين بإضافة رسالة للمستلم"
+
+#: views/admin/settings/header.php:22
+msgid "Free"
+msgstr "مجاني"
+
+#: views/admin/settings/header.php:31
+msgid "Continue"
+msgstr "متابعة"
+
+#: views/admin/settings/header.php:41
+msgid "Upgrade to premium"
+msgstr "الترقية إلى بريميوم"
+
+#. translators: %s: plugin name
+#: views/admin/settings/welcome.php:23
+#, php-format
+msgid "Thanks for installing %s!"
+msgstr "شكرًا لتثبيت %s!"
+
+#. translators: %s: link to a new box product
+#: views/admin/settings/welcome.php:35
+#, php-format
+msgid ""
+"Create %s, pick the items shoppers can choose from and set how many go in "
+"the box."
+msgstr ""
+"أنشئ %s، واختر المنتجات التي يمكن للمتسوقين الاختيار منها، وحدد عدد ما يدخل "
+"في الصندوق."
+
+#: views/admin/settings/welcome.php:36
+msgid "a box product"
+msgstr "منتجًا من نوع صندوق"
+
+#: views/admin/settings/welcome.php:51
+msgid "Dismiss"
+msgstr "تجاهل"
+
+#: views/frontend/add-to-cart/box.php:79
+msgid "Show more items"
+msgstr "عرض المزيد من المنتجات"
+
+#: views/frontend/add-to-cart/box.php:81
+msgid "Start over"
+msgstr "البدء من جديد"
+
+#: views/frontend/box/gift-note.php:17
+msgid "Gift note (optional)"
+msgstr "رسالة الهدية (اختيارية)"
+
+#. translators: %d: maximum number of characters
+#: views/frontend/box/gift-note.php:23
+#, php-format
+msgid "Up to %d characters."
+msgstr "الحد الأقصى للأحرف: %d."
+
+#. translators: %d: minimum quantity
+#: views/frontend/box/item-card.php:39 views/frontend/box/item-row.php:36
+#, php-format
+msgid "At least %d in every box"
+msgstr "لا يقل عن %d في كل صندوق"
+
+#: views/frontend/box/layout-list.php:29
+msgid "Quantity"
+msgstr "الكمية"
+
+#. translators: %s: item name
+#: views/frontend/box/quantity.php:21
+#, php-format
+msgid "Remove one %s"
+msgstr "إزالة واحد من %s"
+
+#. translators: %s: item name
+#: views/frontend/box/quantity.php:23
+#, php-format
+msgid "%s quantity"
+msgstr "كمية %s"
+
+#. translators: %s: item name
+#: views/frontend/box/quantity.php:34
+#, php-format
+msgid "Add one %s"
+msgstr "إضافة واحد من %s"
+
+#: views/frontend/box/quantity.php:36
+msgid "Add"
+msgstr "إضافة"
+
+#: views/frontend/box/summary.php:24
+msgid "Box total:"
+msgstr "إجمالي الصندوق:"
+
+#: views/frontend/cart/edit-link.php:14
+msgid "Edit box"
+msgstr "تعديل الصندوق"
+
+#: assets/build/admin/customizer.js:1
+msgid "Theme default"
+msgstr "افتراضي القالب"
+
+#: assets/build/admin/customizer.js:1
+msgid "Use the theme colour"
+msgstr "استخدام لون القالب"
+
+#: assets/build/admin/customizer.js:1
+msgid "Product page"
+msgstr "صفحة المنتج"
+
+#: assets/build/admin/customizer.js:1
+msgid "Preview size"
+msgstr "حجم المعاينة"
+
+#: assets/build/admin/customizer.js:1
+msgid "Desktop"
+msgstr "سطح المكتب"
+
+#: assets/build/admin/customizer.js:1
+msgid "Phone"
+msgstr "الهاتف"
+
+#: assets/build/admin/customizer.js:1
+msgid "Box builder preview"
+msgstr "معاينة منشئ الصندوق"
+
+#: assets/build/admin/customizer.js:1
+msgid "The preview could not be rendered."
+msgstr "تعذّر عرض المعاينة."
+
+#: assets/build/admin/customizer.js:1
+msgid ""
+"A sample box with six items. Your product pages may look a little different,"
+" depending on your theme."
+msgstr ""
+"صندوق نموذجي يضم ستة منتجات. قد تبدو صفحات منتجاتك مختلفة قليلًا حسب القالب."
+
+#: assets/build/admin/customizer.js:1
+msgid "Counter"
+msgstr "العدّاد"
+
+#: assets/build/admin/customizer.js:1
+msgid "Still to choose"
+msgstr "المتبقي للاختيار"
+
+#: assets/build/admin/customizer.js:1
+msgid "Box is full"
+msgstr "الصندوق ممتلئ"
+
+#: assets/build/admin/customizer.js:1
+msgid "Add button"
+msgstr "زر الإضافة"
+
+#: assets/build/admin/customizer.js:1
+msgid "Items as"
+msgstr "عرض المنتجات كـ"
+
+#: assets/build/admin/customizer.js:1
+msgid "Place the builder"
+msgstr "موضع المنشئ"
+
+#: assets/build/admin/customizer.js:1
+msgid "Columns on wide screens"
+msgstr "الأعمدة على الشاشات العريضة"
+
+#: assets/build/admin/customizer.js:1
+msgid "Fewer on narrow screens, so cards never get too small."
+msgstr "أقل على الشاشات الضيقة، حتى لا تصبح البطاقات صغيرة جدًا."
+
+#: assets/build/admin/customizer.js:1
+msgid ""
+"Next to the image most themes have room for 3 or 4; choose Full width above "
+"for 5 or 6."
+msgstr ""
+"بجانب الصورة تتسع معظم القوالب لـ 3 أو 4؛ اختر «بعرض كامل» أعلاه لـ 5 أو 6."
+
+#: assets/build/admin/customizer.js:1
+msgid "Columns on phones"
+msgstr "الأعمدة على الهواتف"
+
+#: assets/build/admin/customizer.js:1
+msgid "Images"
+msgstr "الصور"
+
+#: assets/build/admin/customizer.js:1
+msgid "Item prices"
+msgstr "أسعار المنتجات"
+
+#: assets/build/admin/customizer.js:1
+msgid "Always hidden in boxes with a fixed price."
+msgstr "مخفية دائمًا في الصناديق ذات السعر الثابت."
+
+#: assets/build/admin/customizer.js:1
+msgid "Short description"
+msgstr "الوصف المختصر"
+
+#: assets/build/admin/customizer.js:1
+msgid "Sold-out items"
+msgstr "المنتجات النافدة"
+
+#: assets/build/admin/customizer.js:1
+msgid "Choosing items"
+msgstr "اختيار المنتجات"
+
+#: assets/build/admin/customizer.js:1
+msgid "Quantity control"
+msgstr "التحكم في الكمية"
+
+#: assets/build/admin/customizer.js:1
+msgid "Summary on phones"
+msgstr "الملخص على الهواتف"
+
+#: assets/build/admin/customizer.js:1
+msgid ""
+"The count, the total and the add button can stay in view while shoppers "
+"scroll."
+msgstr ""
+"يمكن أن تبقى الكمية والمجموع وزر الإضافة ظاهرة أثناء تمرير المتسوقين للصفحة."
+
+#: assets/build/admin/customizer.js:1
+msgid "Colours"
+msgstr "الألوان"
+
+#: assets/build/admin/customizer.js:1
+msgid "Accent"
+msgstr "اللون المميز"
+
+#: assets/build/admin/customizer.js:1
+msgid "Progress, chosen items and counts."
+msgstr "التقدم والمنتجات المختارة والأعداد."
+
+#: assets/build/admin/customizer.js:1
+msgid "Buttons"
+msgstr "الأزرار"
+
+#: assets/build/admin/customizer.js:1
+msgid "Wording"
+msgstr "النصوص"
+
+#: assets/build/admin/customizer.js:1
+msgid "Leave a field empty to use the default, in the shopper's language."
+msgstr "اترك الحقل فارغًا لاستخدام النص الافتراضي بلغة المتسوق."
+
+#: assets/build/admin/customizer.js:1
+msgid "{selected} is the number chosen, {size} the box size."
+msgstr "يمثل {selected} العدد المختار، و{size} حجم الصندوق."
+
+#: assets/build/admin/customizer.js:1
+msgid "{remaining} is how many are still needed."
+msgstr "يمثل {remaining} العدد المتبقي المطلوب."
+
+#: assets/build/admin/customizer.js:1
+msgid "Unsaved changes"
+msgstr "تغييرات غير محفوظة"
+
+#: assets/build/admin/customizer.js:1
+msgid "Save changes"
+msgstr "حفظ التغييرات"
